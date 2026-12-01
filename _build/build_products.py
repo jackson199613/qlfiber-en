@@ -36,7 +36,7 @@ dict(f="p-fiber.html", idx="01", en="METAL FIBER & YARN", bg="img/jlw-yarn.webp"
  uses=["Anti-static and EMI shielding fabric, non-wovens and conductive compounds",
        "Heated apparel, blankets, gloves, seat and steering-wheel heating",
        "Conductive sewing thread, signal routing in smart garments",
-       "Reinforcing fiber for friction materials and high-temperature composites",
+       "Conductive plastics and high-temperature composites",
        "Feedstock for sintered felt, woven textiles and filter elements"],
  notes="If your product has a resistance limit, state it at enquiry and we will test samples before qualification.",
  gal=[("img/yarn-real-set.webp","Metal fiber yarn and thread range"),("img/yarn-real-thread-set.webp","QL metal fiber thread"),("img/yarn-real-filament.webp","Metal fiber filament"),("img/yarn-real-silicone.webp","Silicone-insulated metal fiber thread"),("img/yarn-real-ptfe.webp","PTFE-insulated metal fiber thread"),("img/yarn-real-bobbin.webp","Bobbin sewing thread")]),

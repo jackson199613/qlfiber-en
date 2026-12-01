@@ -120,7 +120,7 @@ dict(f="a-specialty.html", idx="04", en="SPECIALTY MATERIALS", bg="img/jlw-felt.
  h1="Where ceramics crack and foams give up",
  lead="Metal fiber formed into porous plates, burner media, sintered felts and damping mats — for surface combustion, gas distribution, thermal shock, vibration and precision gas duties that ordinary porous materials cannot hold.",
  kpis=[("50","–90%","Porosity, by design"),("1100","°C","Peak service rating"),("2","–3 mm","Damping felt thickness")],
- buyers="Burner and thermal equipment makers · exhaust treatment and catalyst substrate producers · water-electrolysis hydrogen equipment makers · industrial vibration, noise control and high-temperature sealing component makers",
+ buyers="Burner and thermal equipment makers · exhaust treatment and catalyst substrate producers · industrial vibration, noise control and high-temperature sealing component makers",
  conds="Surface combustion, high-temperature gas distribution, thermal shock, vibration and noise, high-temperature corrosive filtration",
  products="Metal fiber porous plate · metal burner plate · sintered felt · damping felt · specialty fibers including PBO",
  verify="Sample testing, bench testing, small-batch machine build",
@@ -131,13 +131,12 @@ dict(f="a-specialty.html", idx="04", en="SPECIALTY MATERIALS", bg="img/jlw-felt.
   "A specific porosity, thickness or shape is required, and standard parts cannot meet it."],
  prio=[("A","Burner and thermal equipment makers","Metal burner plates and porous plates are mature applications"),
        ("B","Exhaust treatment and catalyst substrate producers; industrial vibration and noise control component makers","Porous plates and damping felts match their requirements closely"),
-       ("C","Water-electrolysis hydrogen equipment makers","An emerging requirement, co-developed to the equipment specification")],
+       ],
  combo=[("Surface combustion and thermal processing","Metal burner plate in FeCrAl, NiCrFe, titanium or stainless steel fiber","Even radiating surface, fast response and tolerant of extreme temperature swings"),
         ("Gas distribution and fluidisation","Metal fiber porous plate, porosity 50–90% by design","Three-dimensional open-pore structure, weldable and machinable, resists thermal shock without fracturing"),
         ("Exhaust treatment and catalyst substrates","Porous plate, sintered porous media, chopped fiber","Heat resistant and able to carry catalyst"),
         ("Damping, sound absorption and high-temperature cushioning","Damping felt 2–3 mm thick, rated 350–1100 °C; needled felt","High damping, ageing resistant and free of outgassing in vacuum"),
-        ("Gas diffusion layers for hydrogen production","Titanium or nickel fiber felt","Co-developed to the equipment maker's specification"),
-        ("High-strength heat-resistant fibers","PBO and aramid specialty fibers","Complementing high-temperature conveyor belts, sewing thread and protective materials")],
+        ("High-strength heat-resistant fibers","PBO and aramid specialty fibers","For high-temperature sewing thread and protective materials")],
  terms=["Shape, thickness, porosity and alloy are made to your drawing or sample.",
         "Build samples for bench or rig testing first, then move to small-batch supply."],
  checks=["Porosity, flow resistance and integrity after thermal shock.",
@@ -150,23 +149,22 @@ dict(f="a-specialty.html", idx="04", en="SPECIALTY MATERIALS", bg="img/jlw-felt.
 
 dict(f="a-automotive.html", idx="05", en="AUTOMOTIVE", bg="img/yarn-carseat.webp",
  h1="From glass forming to heated seats, one material family",
- lead="Metal fiber components across the automotive chain — bending mould covers, insulated metal fiber thread, chopped fiber for friction materials, sintered porous media for exhaust treatment and hydraulic filtration.",
+ lead="Metal fiber components across the automotive chain — bending mould covers, insulated metal fiber thread, sintered porous media for exhaust treatment and hydraulic filtration.",
  kpis=[("1","–64 Ω/m","Metal fiber thread resistance options"),("30","MPa","Hydraulic element rating"),("12","µm","Monofilament diameter")],
- buyers="Automotive glass forming plants · seat heating and wiring harness suppliers · brake pad makers · exhaust after-treatment and hydraulic component manufacturers",
- conds="Automotive glass hot bending, seat and steering-wheel heating, friction materials, diesel exhaust treatment, hydraulic system filtration",
- products="Metal fiber woven cloth · insulated metal fiber thread · chopped fiber · sintered porous media · hydraulic elements",
+ buyers="Automotive glass forming plants · seat heating and wiring harness suppliers · exhaust after-treatment and hydraulic component manufacturers",
+ conds="Automotive glass hot bending, seat and steering-wheel heating, exhaust treatment, hydraulic system filtration",
+ products="Metal fiber woven cloth · insulated metal fiber thread · sintered porous media · hydraulic elements",
  verify="Sample trial, bench testing, component qualification",
  problems=[
   "Hot bending mould cover materials have a short life, and forming marks affect the appearance of the glass.",
   "Metal fiber thread resistance is unstable, heat is uneven, and wires break after repeated flexing.",
-  "Friction materials and exhaust treatment components need heat- and wear-resistant reinforcing fiber.",
+  "Exhaust treatment and hydraulic components need heat-resistant, high-pressure capable media.",
   "Component suppliers need materials that stay stable and batch-consistent over a long programme."],
  prio=[("A","Automotive glass forming plants","Shares products with the glass processing solution, so it is the fastest entry point"),
-       ("B","Seat heating and wiring harness suppliers; brake pad makers","Insulated metal fiber thread and chopped fiber match their needs closely"),
+       ("B","Seat heating and wiring harness suppliers","Insulated metal fiber thread matches their needs closely"),
        ("C","Exhaust after-treatment and hydraulic component makers","Long qualification cycles, pursued in a second phase")],
  combo=[("Hot bending mould covers for automotive glass","Metal fiber woven cloth — plain or twill — and metal fiber tape","Heat resistant, breathable and ductile; reduces forming marks"),
         ("Seat and steering-wheel heating","Insulated and bare QL metal fiber thread","Stable resistance and even heat; the insulation allows the wire to be sewn directly and survive repeated bending"),
-        ("Friction materials","Chopped metal fiber","Reinforces the matrix, conducts heat away and improves high-temperature stability"),
         ("Exhaust after-treatment","Sintered porous media and porous plate","Heat resistant and able to act as a catalyst substrate"),
         ("Hydraulic and lubrication filtration","Pleated elements and metal mesh sintered elements","High-pressure capable and suitable for back-flushing")],
  terms=["We support the sample qualification process used by component suppliers, and provide material parameters and test data.",
@@ -174,7 +172,7 @@ dict(f="a-automotive.html", idx="05", en="AUTOMOTIVE", bg="img/yarn-carseat.webp
  checks=["Service life of the mould cover fabric and the appearance pass rate of the glass.",
          "Resistance tolerance, flex cycles and insulation performance of the metal fiber thread.",
          "Batch consistency and long-term supply capability."],
- pitch="From bending moulds for automotive glass to heated seats and friction materials, metal fiber does jobs that ordinary fibers cannot. QL supplies stainless steel fiber fabrics for glass bending mould covers, insulated metal fiber thread with stable resistance for seat and steering-wheel heating, chopped fiber for friction materials, and sintered porous media for exhaust treatment. Tell us your part and specification — we will match the material and support your validation.",
+ pitch="From bending moulds for automotive glass to heated seats, metal fiber does jobs that ordinary fibers cannot. QL supplies stainless steel fiber fabrics for glass bending mould covers, insulated metal fiber thread with stable resistance for seat and steering-wheel heating, and sintered porous media for exhaust treatment. Tell us your part and specification — we will match the material and support your validation.",
  sell="From glass forming to seat heating — stable metal fiber materials that improve component consistency.",
  gal=[("img/yarn-carseat.webp","Seat heating layer"),("img/prod-heatwire.webp","Insulated metal fiber thread"),
       ("img/rd-tape.webp","Metal fiber woven cloth"),("img/jlw-cart-pleat.webp","Hydraulic filter element")]),
@@ -222,7 +220,7 @@ dict(f="a-more.html", idx="07", en="MORE APPLICATIONS · CO-DEVELOPMENT", bg="im
   "Ceramic, polymer or coated parts fail under combined heat, corrosion, abrasion or repeated flexing.",
   "You need a specific porosity, resistance, thickness or shape and cannot find it off the shelf.",
   "Development stalls because no supplier will build small sample lots for testing."],
- prio=[("A","Directions already in service — regenerative heat-exchanger media, high-temperature silencers, resin grinding wheels, conveyor belts and seat moulds, gas distribution plates, membrane supports, catalyst carriers, vacuum-pump protection, pipeline freeze protection, medical heating elements, robot cabling","The process is proven, so matching samples come fastest"),
+ prio=[("A","Industries we already serve beyond the six solutions","The process is proven, so matching samples come fastest"),
        ("B","Replacing an existing material — ceramic, polymer foam, coated or plated textile","The conditions are known and the comparison against the current part is clear"),
        ("C","New components still in development","We work alongside your team from the first sample")],
  combo=[("Conductivity and heating","Metal fiber, pure-metal and blended yarn, insulated metal fiber thread, woven tape","The conductor is solid metal, so performance does not fade with washing or flexing"),
@@ -316,9 +314,10 @@ for a in APPS:
 """ + footer()
     w(a["f"], html)
 
-MORE_DIRS = ["Regenerative heat-exchanger media", "High-temperature silencers", "Resin grinding wheels", "Conveyor belts and seat moulds",
-             "Gas distribution plates", "Membrane supports", "Catalyst carriers", "Vacuum-pump protection",
-             "Pipeline freeze protection", "Medical heating elements", "Robot cabling", "Burner media"]
+# 2026.12.01 client 7.0: list industry names only — no specific uses, no undisclosed new directions
+MORE_DIRS = ["New energy", "Petrochemicals", "Non-ferrous metallurgy", "Environmental protection",
+             "Gas combustion", "Pharmaceutical & food", "Electronics & telecom", "Wire & cable",
+             "Semiconductor packaging", "Packaging & printing", "Gas turbines", "Marine"]
 
 
 def more_page(a):
@@ -351,9 +350,9 @@ def more_page(a):
 </div></section>
 
 <section class="sec alt"><div class="wrap">
-  <div class="sec-h"><div class="eyebrow rv">Already in service</div>
-    <h2 class="h-md rv d1" style="margin-top:14px">Directions beyond the six industries</h2>
-    <p class="lead rv d2">Metal fiber already works in these places. The next direction may come from your requirement.</p></div>
+  <div class="sec-h"><div class="eyebrow rv">More industries</div>
+    <h2 class="h-md rv d1" style="margin-top:14px">Industries we also serve</h2>
+    <p class="lead rv d2">Beyond the six solutions, QL metal fiber materials serve these industries. The next one may be yours.</p></div>
   <div class="odirs">{dirs}</div>
 </div></section>
 

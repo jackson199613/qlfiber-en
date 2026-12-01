@@ -15,7 +15,7 @@ PAGES=[("Home","index.html","Brand positioning, key figures, products, applicati
  ("Glass Processing","a-glass.html","Roller covers, toothed bar protection and mould covers."),
  ("Filtration & Separation","a-filtration.html","Polymer melt, viscose, gas and hydraulic filtration."),
  ("EMI Shielding & Anti-static","a-emi.html","Shielding fabric, anti-static textiles and earthing."),
- ("Specialty Materials","a-specialty.html","Burners, hydrogen equipment, damping and acoustics."),
+ ("Specialty Materials","a-specialty.html","Burners, porous plates, damping and acoustics."),
  ("Automotive","a-automotive.html","Seat, steering wheel and battery-adjacent heating."),
  ("Functional Textiles","a-textiles.html","Heated apparel, smart wearables and conductive thread."),
  ("More Applications · Co-Development","a-more.html","Custom metal fiber materials for conditions outside the six industries."),

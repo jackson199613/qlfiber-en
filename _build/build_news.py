@@ -73,6 +73,8 @@ POSTS=[
 
 # 旧的两篇公司新闻（600 m³/h 设备、FILTECH）按甲方新闻清单撤下，由下方新闻取代
 POSTS=[p for p in POSTS if p["s"] not in ("article-4","article-6")]
+# 2026.12.01 client 7.0: application know-how articles withdrawn (oil recovery, glass tempering, thread resistance)
+POSTS=[p for p in POSTS if p["s"] not in ("article-2","article-3","article-5")]
 from news_data_en import NEWS
 import re as _re
 def _html(paras):

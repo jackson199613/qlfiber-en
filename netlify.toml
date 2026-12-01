@@ -50,3 +50,41 @@
   from = "/article-6.html"
   to = "/news.html"
   status = 301
+
+# 2026.12.01 client 7.0: application know-how articles withdrawn
+[[redirects]]
+  from = "/article-2.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-2"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-3.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-3"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-5.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-5"
+  to = "/news.html"
+  status = 301
+  force = true
+

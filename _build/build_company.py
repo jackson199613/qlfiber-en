@@ -84,7 +84,7 @@ HIST=[("2002","Founded","The company is established in Longyan, Fujian, to produ
   ("2010","Filter elements","Element assembly is brought in house — pleating, support mesh lamination, end fittings and welding."),
   ("2013","Textiles for glass","Knitted and braided sleeves for glass tempering rollers enter series production."),
   ("2016","Conductive yarn","Blended and insulated conductive yarn for heating and shielding applications is industrialised."),
-  ("2019","Research partnerships","Provincial research on metal fiber forming; collaboration on electromagnetic shielding fabric with the Ningbo Institute of Materials Technology, Chinese Academy of Sciences."),
+  ("2019","Research partnerships","Provincial science and technology projects; research partnerships with universities and institutes."),
   ("2020","Oil recovery","The coalescing oil recovery system is commercialised for nickel-cobalt extraction circuits."),
   ("2021","NEEQ listing","The company lists on the National Equities Exchange and Quotations under code 872336."),
   ("2023","Smart wearables","A provincial project on flexible functional materials for smart wearables begins."),

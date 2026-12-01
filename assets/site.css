@@ -793,3 +793,7 @@ img[src*="img/pc-"][src][src]{object-fit:contain!important;background:#f6f6f4!im
 .line{display:flex;flex-direction:column}
 .line .bd{flex:1 1 auto;display:flex;flex-direction:column;align-items:flex-start}
 .line .bd .more{margin-top:auto;padding-top:14px}
+/* 2026.12.01 client 6.0: industries we serve (names only) */
+.ind-all{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;padding:16px 18px;border-radius:14px;background:rgba(201,162,39,.08);border:1px solid rgba(0,0,0,.08)}
+.ind-all span{font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-right:6px}
+.ind-all i{font-style:normal;font-size:13.5px;padding:4px 11px;border-radius:999px;background:#fff;border:1px solid rgba(0,0,0,.1)}

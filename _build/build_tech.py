@@ -37,14 +37,20 @@ PROJECTS=[("2026","Provincial","High-efficiency metal coalescing oil removal equ
   ("2020","Provincial","Electromagnetic shielding metal fiber fabric, with the Ningbo Institute of Materials Technology, Chinese Academy of Sciences"),
   ("2019","Provincial","Joint industry–university research on metal fiber forming")]
 
+# 2026.12.01 client 7.0: no named team / research subjects on the site — platforms and counts only
+PLATFORMS=[("QL New Materials Innovation Institute","Fujian provincial new-type R&D institution"),
+           ("Enterprise technology centre","Fujian provincial recognition, 2022"),
+           ("Postdoctoral innovation practice base","Fujian provincial recognition")]
+PROJ_SUMMARY=[("Provincial science and technology projects","4"),("City-level science and technology projects","2")]
+
 html = head("R&D Overview — Metal Fiber Research and Development | QL Metal Fiber",
-  "A five-person core R&D team, eleven university and institute partnerships, four provincial research projects, and a laboratory that tests every material we propose.",
-  "technology.html","metal fiber R&D, materials research, China metal fiber manufacturer",
+  "Three provincial R&D platforms, eleven university and institute partnerships, four provincial research projects, and a laboratory that tests every material we propose.",
+  "technology.html","metal fiber R&D, metal fiber, sintered felt, conductive fiber, high temperature resistant, corrosion resistant, testing laboratory",
   json.dumps({"@context":"https://schema.org","@type":"WebPage","name":"R&D Overview","url":f"{SITE}/technology.html"},ensure_ascii=False),
   "img/lab-wide-01.webp") + header("technology.html") + crumb([("Technology","technology.html"),("R&D Overview",None)]) + page_hero(
   "01","TECHNOLOGY","We develop the material, not just the part",
   "Metal fiber behaviour is set long before a part is made — at the drawing die, the web, the sintering cycle. That is where our research sits, and it is why we can change a property rather than only select from a catalogue.",
-  [("5","","Core R&D engineers"),("11","","University and institute partners"),("4","","Provincial research projects")],
+  [("3","","Provincial R&D platforms"),("11","","University and institute partners"),("4","","Provincial research projects")],
   "img/lab-wide-01.webp") + subnav(SUB_TECH,"technology.html") + f"""
 <main>
 <section class="sec"><div class="wrap">
@@ -61,7 +67,7 @@ html = head("R&D Overview — Metal Fiber Research and Development | QL Metal Fi
         <li><b>Sintering and joining.</b> Vacuum sintering cycles, lamination with support mesh, welding and pleating of finished media.</li>
       </ul>
     </div>
-    <div class="rv d1">{spec("Core R&D team", ["Role","Background"], [(t,b) for t,b in TEAM])}</div>
+    <div class="rv d1">{spec("R&D platforms", ["Platform","Recognition"], PLATFORMS)}</div>
   </div>
 </div></section>
 
@@ -81,7 +87,7 @@ html = head("R&D Overview — Metal Fiber Research and Development | QL Metal Fi
 
 <section class="sec"><div class="wrap">
   <div class="g2" style="gap:56px;align-items:start">
-    <div class="rv">{spec("Provincial research projects", ["Year","Level","Subject"], PROJECTS)}</div>
+    <div class="rv">{spec("Research projects", ["Level","Count"], PROJ_SUMMARY)}</div>
     <div class="prose rv d1">
       <div class="eyebrow">Industry–university research</div>
       <h2 class="h-md" style="margin:14px 0 18px">Eleven standing partnerships</h2>

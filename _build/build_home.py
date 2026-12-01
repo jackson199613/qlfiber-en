@@ -17,7 +17,7 @@ APPS = [
   "Porous plates, burner media and damping felts where ceramics crack under thermal shock and foams lose strength.",
   "img/jlw-felt.webp"),
  ("a-automotive.html","Automotive","",
-  "From glass bending mould covers and heated seats to friction materials and hydraulic filtration.",
+  "From glass bending mould covers and heated seats to exhaust treatment and hydraulic filtration.",
   "img/yarn-carseat.webp"),
  ("a-textiles.html","Functional Textiles &amp; Smart Wearables","",
   "Weavable, sewable, washable conductive and heating yarns that run on standard textile equipment.",
@@ -119,11 +119,19 @@ INTRO = r"""
 <script src="assets/intro.js"></script>
 """
 
+# 2026.12.01 client 6.0: full industry list from each division's profile (names only, no specific uses)
+INDUSTRIES = ["Chemical fiber & polyester film", "Petrochemicals", "Chemicals", "Non-ferrous metallurgy", "New energy",
+              "Environmental protection", "Edible oil", "Glass manufacturing", "Automotive", "Precision electronics",
+              "Electronics & telecom", "Wire & cable", "Semiconductor packaging", "Packaging & printing",
+              "High-temperature filtration", "Anti-static weaving", "Flexible signal transmission", "Specialty protection",
+              "Smart wearables", "Aerospace", "Marine", "Gas turbines", "Nuclear power"]
+ALL_INDS = "".join(f"<i>{x.replace('&', '&amp;')}</i>" for x in INDUSTRIES)
+
 html = head(
  "QL Metal Fiber | Stainless Steel Fiber, Sintered Felt, Filter Elements & Oil Recovery",
  "Fujian QL Metal Fiber manufactures the full chain in-house: micron-scale stainless steel fiber from 2 µm, yarns, technical textiles, sintered filter media, filter elements and oil recovery systems. Samples and application testing before you commit.",
  "index.html",
- "metal fiber, stainless steel fiber, sintered metal fiber felt, metal filter element, knitted roller sleeve, conductive yarn, oil water separation, China manufacturer",
+ "metal fiber, stainless steel fiber, high temperature resistant, corrosion resistant, conductive, anti-static, EMI shielding, high porosity, cleanable and reusable, filtration rating, sintered metal fiber felt, metal filter element, oil water separation, China manufacturer",
  SCHEMA) + header("") + INTRO + f"""
 <main>
 <section class="hero dk">
@@ -169,6 +177,7 @@ html = head(
       <h2 class="h-lg rv d1">Start from your process, not our catalogue.</h2>
       <p class="lead rv d2">Buyers rarely ask what products we have. They ask whether a material will survive their furnace temperature, their solvent, their precision requirement — and for how long. So we organise everything by the conditions you run.</p>
     </div>
+    <div class="ind-all rv"><span>Industries we serve</span>{ALL_INDS}</div>
     <div class="g3">{app_cards}</div>
     <p class="rv" style="margin-top:34px"><a class="tlink" href="applications.html">All application solutions, including co-development<svg class="i" style="width:14px;height:14px"><use href="#i-arrow"/></svg></a></p>
   </div>

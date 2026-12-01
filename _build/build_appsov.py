@@ -84,7 +84,7 @@ html = head("Application Solutions | Metal Fiber by Operating Condition — QL M
       <div class="eyebrow rv">More Applications · Co-Development</div>
       <h2 class="h-lg rv d1" style="margin:16px 0 16px">Your conditions, our fiber.</h2>
       <p class="lead rv d2">Metal fiber is a platform material, not a single product. If your process needs the heat, corrosion and conductivity of metal together with the flexibility and porosity of a fiber, the application does not have to be on this list. Tell us the conditions and we will propose the fiber, the form and the alloy, build samples in our lab and work with you through small-batch validation to stable supply.</p>
-      <p class="rv d3" style="margin-top:14px;color:var(--muted);font-size:14.8px;line-height:1.75">Directions already in service include regenerative heat-exchanger media, high-temperature silencer and sound-absorbing material, resin grinding wheels, high-temperature conveyor belts and seat moulds, fluidised-bed gas distribution plates, membrane supports, catalyst carriers, vacuum-pump protection filtration, pipeline freeze-protection heating, heating elements for medical devices and robot cabling.</p>
+      <p class="rv d3" style="margin-top:14px;color:var(--muted);font-size:14.8px;line-height:1.75">QL metal fiber materials also serve new energy, petrochemicals, non-ferrous metallurgy, environmental protection, gas combustion, pharmaceutical and food, electronics and telecom, wire and cable, semiconductor packaging, packaging and printing, gas turbines and marine.</p>
       <div class="cta-row rv d3"><a class="btn btn-dark" href="a-more.html">Explore co-development<svg><use href="#i-arrow"/></svg></a></div>
     </div>
     <div class="rv d1">{steps}</div>
