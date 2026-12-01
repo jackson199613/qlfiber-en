@@ -77,7 +77,7 @@ LINE_DEPT = {"p-fiber.html": "yarn", "p-felt.html": "media", "p-textile.html": "
 
 DEPTS = [
     {"key": "sales", "name": "Sales Management", "people": [("Ms. Luo", "+86 153 5992 7344"), ("Ms. Lai", "+86 195 5974 2413")], "email": "hcq@jl-jiber.com"},
-    {"key": "media", "name": "Filter Media Division", "people": [("Ms. Fang", "+86 133 4834 2686"), ("Ms. Shi", "+86 189 5089 6159")], "email": "sale@jl-fiber.com"},
+    {"key": "media", "name": "Filter Media Division", "people": [("Ms. Fang", "+86 133 4836 8499", "info@jl-fiber.com"), ("Ms. Shi", "+86 189 5089 6159")], "email": "sale@jl-fiber.com"},
     {"key": "yarn", "name": "Yarn Division", "people": [("Mr. Ye", "+86 133 1399 4499"), ("Ms. Yang", "+86 181 5982 1773")], "email": "yrh@jl-jiber.com"},
     {"key": "purify", "name": "Purification Division", "people": [("Ms. Liao", "+86 139 5972 1647"), ("Ms. Jiang", "+86 198 5971 1431")], "email": "whr@jl-jiber.com"},
     {"key": "thermo", "name": "Thermal Division", "people": [("Ms. Shi", "+86 187 6010 2933"), ("Ms. Chen", "+86 199 0697 1337")], "email": "chejian@jl-fiber.com"},
@@ -95,10 +95,12 @@ PHONE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2
 
 
 def dept_block(d, title=None):
-    rows = "".join(
-        f'<li><span class="who">{p}</span><a class="tel" href="tel:{t.replace(" ", "")}">{t}</a>'
-        + (f'<a class="mail" href="mailto:{d["email"]}">{d["email"]}</a>' if d["email"] else '<span class="mail"></span>') + '</li>'
-        for p, t in d["people"])
+    def row(pp):  # 2026.12.01: a person may have their own email (Filter Media, Ms. Fang)
+        p, t = pp[0], pp[1]
+        em = pp[2] if len(pp) > 2 else d["email"]
+        return (f'<li><span class="who">{p}</span><a class="tel" href="tel:{t.replace(" ", "")}">{t}</a>'
+                + (f'<a class="mail" href="mailto:{em}">{em}</a>' if em else '<span class="mail"></span>') + '</li>')
+    rows = "".join(row(pp) for pp in d["people"])
     return f'<div class="cdept"><h3><i>{PHONE_SVG}</i>{title or d["name"]}</h3><ul>{rows}</ul></div>'
 
 
