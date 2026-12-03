@@ -123,7 +123,9 @@
     return out;
   }
 
-  var TS = [0, 1.05, 2.3, 3.55, 4.8], DUR = 0.8, T_NAME = 5.6, T_OUT = 7.1, T_END = 7.6;
+  /* 2026-12-03 client 9.01 item 1: keep the original speed (no speed-up); cut content to about 3 s instead —
+     only draw -> twist -> the QL mark and name; the weave and sinter stages and the step captions are dropped */
+  var SEQ = [0, 1, 4], TS = [0, 0.6, 1.3], DUR = 0.8, T_NAME = 2.0, T_OUT = 2.6, T_END = 3.05;
   var X = new Float32Array(K), Y = new Float32Array(K);
 
   function frame(now) {
@@ -134,8 +136,6 @@
     cx.lineCap = 'round'; cx.lineJoin = 'round';
     var cxp = W / 2, cyp = H * 0.45;
     var draw = ease(e / 0.95);                         
-    var lag = 0.3, st = e < TS[1] + lag ? 0 : e < TS[2] + lag ? 1 : e < TS[3] + lag ? 2 : e < TS[4] + 0.1 ? 3 : -1;   
-    setStep(st);
     var burst = e > T_OUT ? (e - T_OUT) : 0;
 
     if (e < TS[1] + 0.05) {
@@ -155,17 +155,17 @@
     if (e >= TS[1]) {
       for (var i = 0; i < M; i++) {
         var f = F[i], n = 1, fn = 0;
-        for (var s = 4; s >= 1; s--) { var v = (e - TS[s] - f.d * 0.25) / DUR; if (v > 0) { n = s; fn = easeIO(v); break; } }
-        if (n === 4 && !targetsReady) { n = 3; fn = 1; }
+        for (var s = SEQ.length - 1; s >= 1; s--) { var v = (e - TS[s] - f.d * 0.25) / DUR; if (v > 0) { n = s; fn = easeIO(v); break; } }
+        if (SEQ[n] === 4 && !targetsReady) { n = 1; fn = 1; }
         var lum = 1;
         for (var k = 0; k < K; k++) {
-          var a = shape(n - 1, i, k, e), ax = a[0], ay = a[1], al = a[2];
-          var b = shape(n, i, k, e);
+          var a = shape(SEQ[n - 1], i, k, e), ax = a[0], ay = a[1], al = a[2];
+          var b = shape(SEQ[n], i, k, e);
           X[k] = ax + (b[0] - ax) * fn; Y[k] = ay + (b[1] - ay) * fn;
           if (k === (K >> 1)) lum = al + (b[2] - al) * fn;
           if (burst) { var s2 = 1 + burst * burst * 9; X[k] = cxp + (X[k] - cxp) * s2; Y[k] = (H / 2) + (Y[k] - H / 2) * s2; }
         }
-        var toName = n === 4 ? fn : 0;
+        var toName = SEQ[n] === 4 ? fn : 0;
         var alpha = Math.min(1, 0.72 * lum) * (burst ? Math.max(0, 1 - burst * 2.4) : 1);
         
         if (toName < 0.98) {
@@ -185,7 +185,7 @@
     }
     
     var gl = cx.createRadialGradient(cxp, cyp, 0, cxp, cyp, Math.max(W, H) * 0.45);
-    var ga = 0.05 + 0.05 * clamp((e - TS[4]) / 1);
+    var ga = 0.05 + 0.05 * clamp((e - TS[2]) / 1);
     gl.addColorStop(0, 'rgba(255,200,60,' + ga + ')'); gl.addColorStop(1, 'rgba(255,200,60,0)');
     cx.fillStyle = gl; cx.fillRect(0, 0, W, H);
     if (!done) raf = requestAnimationFrame(frame);
@@ -214,7 +214,7 @@
   if (img && !img.complete) waits.push(new Promise(function (r) { img.onload = img.onerror = r; }));
   if (document.fonts && document.fonts.load) waits.push(document.fonts.load('800 60px "Archivo"', 'QL METAL FIBER').catch(function () {}));
   Promise.race([Promise.all(waits), new Promise(function (r) { setTimeout(r, 700); })]).then(start);
-  at(11000, finish);
+  at(6000, finish);
 
   el.querySelector('.qi-skip').onclick = function (e) { e.stopPropagation(); finish(); };
   el.addEventListener('click', finish);

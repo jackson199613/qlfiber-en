@@ -92,8 +92,12 @@ html = head("R&D Overview — Metal Fiber Research and Development | QL Metal Fi
       <div class="eyebrow">Industry–university research</div>
       <h2 class="h-md" style="margin:14px 0 18px">Eleven standing partnerships</h2>
       <p>Joint research with universities and institutes gives us access to characterisation equipment and modelling capability that a company of our size would not otherwise hold, and it keeps our standards work grounded in published method.</p>
-      <ul class="tags">{"".join(f"<li>{p}</li>" for p in PARTNERS)}</ul>
     </div>
+  </div>
+  <!-- 2026-12-03 client 9.01 item 8: eleven partner institutions; photos instead of a list of school names -->
+  <div class="gal c2 rv" style="margin-top:40px">
+    <figure><img src="img/coop-xmut.webp" alt="Xiamen University of Technology teaching and practice base plaque" loading="lazy" width="600" height="450"><figcaption>Xiamen University of Technology · Teaching and practice base</figcaption></figure>
+    <figure><img src="img/coop-lyu.webp" alt="Longyan University internship and training base plaque" loading="lazy" width="600" height="450"><figcaption>Longyan University · Internship and training base</figcaption></figure>
   </div>
 </div></section>
 

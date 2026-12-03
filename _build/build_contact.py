@@ -81,16 +81,8 @@ html = head(f"Contact — Talk to an Engineer | {COMPANY}",
   </div>
 </div></section>
 
-<section class="sec alt" id="departments"><div class="wrap">
-  <div class="sec-h"><div class="eyebrow rv">Contacts by department</div>
-    <h2 class="h-lg rv d1" style="margin-top:14px">Talk directly to the right team</h2>
-    <p class="lead rv d2" style="margin-top:14px">Each product line is looked after by its own division. For general enquiries, contact Sales Management.</p></div>
-  <div class="cdepts rv">{"".join(dept_block(d) for d in DEPTS)}
-    <div class="cdept"><h3><i>{PHONE_SVG}</i>Offices</h3><ul class="offs">{"".join(f'<li><span class="who">{n}</span><span>{a}</span></li>' for n, a in OFFICES)}</ul></div>
-  </div>
-</div></section>
-
-<section class="sec"><div class="wrap">
+<!-- 2026-12-03 client 9.01 item 10: contacts-by-department section removed -->
+<section class="sec alt"><div class="wrap">
   <div class="sec-h"><div class="eyebrow rv">Where we are</div>
     <h2 class="h-lg rv d1" style="margin-top:14px">Head office and plant</h2></div>
   <div class="mapwrap rv">
@@ -110,7 +102,7 @@ html = head(f"Contact — Talk to an Engineer | {COMPANY}",
   </div>
 </div></section>
 
-<section class="sec alt"><div class="wrap">
+<section class="sec"><div class="wrap">
   <div class="sec-h"><div class="eyebrow rv">What we ask for, and why</div>
     <h2 class="h-lg rv d1" style="margin-top:14px">Four things that decide the answer</h2></div>
   <div class="cards4">{cards}</div>

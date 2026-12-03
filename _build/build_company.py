@@ -65,10 +65,11 @@ html = head(f"Company Profile — {COMPANY}",
 </div></section>
 
 <section class="sec alt"><div class="wrap">
-  <div class="sec-h"><div class="eyebrow rv">The plant</div>
-    <h2 class="h-lg rv d1" style="margin-top:14px">Where it is made</h2></div>
-  {gal([("img/mfg-draw-line.webp","Metal fiber production line"),("img/mfg-sinter-01.webp","Vacuum sintering furnace"),
-        ("img/mfg-store-02.webp","Finished goods store"),("img/team-cadre2024.webp","The team, 2024")])}
+  <!-- 2026-12-03 client 9.01 item 2: company profile shows the company, not the workshop and warehouse -->
+  <div class="sec-h"><div class="eyebrow rv">The company</div>
+    <h2 class="h-lg rv d1" style="margin-top:14px">Who you will be working with</h2></div>
+  {gal([("img/about-hall.webp","Lobby, QL New Materials Innovation Institute"),("img/about-showroom.webp","Showroom, QL New Materials Innovation Institute"),
+        ("img/team-cadre2024.webp","The team, 2024")]).replace('class="gal rv"','class="gal c3 rv"')}
 </div></section>
 
 {film_block("Corporate film", "See the company, not just the <em>page</em>", "A walk through the plants, the laboratory and the finished products, with English narration and bilingual subtitles. Three minutes and forty-five seconds.")}
@@ -95,10 +96,10 @@ html = head("History — Metal Fiber Since 2002 | QL Metal Fiber",
   "From bundle-drawn fiber in 2002 to sintered media, filter elements, conductive textiles and 600 m³/h oil recovery systems today.",
   "history.html","QL Metal Fiber history, metal fiber manufacturer since 2002",
   json.dumps({"@context":"https://schema.org","@type":"WebPage","name":"History","url":f"{SITE}/history.html"},ensure_ascii=False),
-  "img/mfg-draw-line.webp") + header("company.html") + crumb([("Company","company.html"),("History",None)]) + page_hero(
+  "img/about-aerial.webp") + header("company.html") + crumb([("Company","company.html"),("History",None)]) + page_hero(
   "02","HISTORY","One capability at a time",
   "Each step below was taken because a customer's problem could not be solved with what we had. That is still how the range grows.",
-  None,"img/mfg-draw-line.webp") + subnav(SUB_CO,"history.html") + f"""
+  None,"img/about-aerial.webp") + subnav(SUB_CO,"history.html") + f"""<!-- 2026-12-03 client 9.01 item 3: no workshop photo on History -->
 <main>
 <section class="sec"><div class="wrap">
   <div class="sec-h"><div class="eyebrow rv">Milestones</div>
