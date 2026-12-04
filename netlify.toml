@@ -74,18 +74,6 @@
   force = true
 
 [[redirects]]
-  from = "/downloads.html"
-  to = "/products.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/downloads"
-  to = "/products.html"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/encyclopedia.html"
   to = "/glossary.html"
   status = 301
@@ -334,6 +322,187 @@
 [[redirects]]
   from = "/a-auto.html"
   to = "/applications.html"
+  status = 301
+  force = true
+
+# 2026-12-04 English site redesign: pages merged or not carried over
+[[redirects]]
+  from = "/honors.html"
+  to = "/quality.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/honors"
+  to = "/quality.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/testing.html"
+  to = "/lab.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/testing"
+  to = "/lab.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coop.html"
+  to = "/rd.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/coop"
+  to = "/rd.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/achievements.html"
+  to = "/rd.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/achievements"
+  to = "/rd.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/jobs.html"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/jobs"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/job-detail.html"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/job-detail"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/selector.html"
+  to = "/products.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/selector"
+  to = "/products.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-3.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-3"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-4.html"
+  to = "/news-14.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-4"
+  to = "/news-14.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-9.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-9"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-11.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-11"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-12.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-12"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-15.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-15"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-17.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-17"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-18.html"
+  to = "/news.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-18"
+  to = "/news.html"
   status = 301
   force = true
 

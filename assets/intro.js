@@ -56,7 +56,7 @@
     var oc = document.createElement('canvas'), ow = Math.round(W), oh = Math.round(H);
     oc.width = ow; oc.height = oh;
     var o = oc.getContext('2d');
-    var fs = Math.max(20, Math.min(62, W / 15));
+    var fs = Math.max(20, Math.min(52, W < 560 ? W / 13 : W / 26));
     var logoR = Math.min(110, Math.max(64, W / 12));
     var cy = H / 2 - fs * 0.9;
     var img = el.querySelector('.qi-mark img');
@@ -65,7 +65,7 @@
       o.drawImage(img, W / 2 - logoR / 2, cy - logoR * 1.05, logoR, logoR); o.restore();
     } catch (e) {}
     o.fillStyle = '#c00000';
-    o.font = '560 ' + fs + 'px "Fraunces","Songti SC","SimSun",serif';
+    o.font = '750 ' + fs + 'px Inter,"Songti SC","SimSun",serif';
     o.textAlign = 'center'; o.textBaseline = 'middle';
     var name = 'Fujian QL Metal Fiber Co., Ltd.';
     if (W < 560) { o.fillText('Fujian QL', W / 2, cy + fs * 1.0); o.fillText('Metal Fiber Co., Ltd.', W / 2, cy + fs * 2.25); }
@@ -211,7 +211,7 @@
   
   var img = el.querySelector('.qi-mark img'), waits = [];
   if (img && !img.complete) waits.push(new Promise(function (r) { img.onload = img.onerror = r; }));
-  if (document.fonts && document.fonts.load) waits.push(document.fonts.load('560 60px "Fraunces"', 'Fujian QL Metal Fiber Co., Ltd.').catch(function () {}));
+  if (document.fonts && document.fonts.load) waits.push(document.fonts.load('750 60px Inter', 'Fujian QL Metal Fiber Co., Ltd.').catch(function () {}));
   Promise.race([Promise.all(waits), new Promise(function (r) { setTimeout(r, 700); })]).then(start);
   at(6000, finish);
 

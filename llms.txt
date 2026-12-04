@@ -1,38 +1,38 @@
 # Fujian QL Metal Fiber Co., Ltd. (QL Metal Fiber)
 
-> A national specialized and sophisticated "Little Giant" enterprise founded in 2002 and listed on NEEQ (stock code 872336), specializing in the R&D, production, sales and technical service of metal fiber and metal fiber products and complete filtration equipment. Products are supplied by five divisions: Purification, Machining, Filter Media, Yarn and Thermal.
+> Metal fiber manufacturer founded in 2002 in Longyan, Fujian, China; listed on NEEQ (stock code 872336). National High-Tech Enterprise and national specialized and sophisticated "Little Giant" enterprise. Makes metal fiber and yarn, high-temperature metal fiber products, sintered metal fiber felt, filter elements and filtration & separation equipment in-house.
 
 ## Key facts
-- Founded: December 2002; joint-stock reform and NEEQ listing: 2017 (stock code 872336)
+- Founded December 2002; NEEQ listing 2017 (872336)
+- 62 granted patents; co-drafted 5 national standards and 1 industry standard (GB/T 20100, GB/T 17492, GB/T 21648, GB/T 45969, GB/T 5330, JB/T 13511)
+- ISO 9001, ISO 14001 and ISO 45001 certified
+- QL New Materials Innovation Institute: provincial new-type R&D institution
 - Address: No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China
-- 62 granted patents
-- Co-drafted 5 national standards and 1 industry standard (GB/T 20100, GB/T 17492, GB/T 21648, GB/T 45969, GB/T 5330, JB/T 13511)
-- Backed by the QL New Materials Innovation Institute (provincial new-type R&D institution); industry-university research with Xiamen University, Tongji University and other universities and institutes
-- Metal fiber felt products are used in the aerospace sector
-- ISO 9001 quality management system certified
+- Email: hcq@jl-jiber.com · Phone: +86 153 5992 7344 / +86 597 2799968
 
-## Five divisions
-- Filtration & separation equipment: QL Filtration System, QL Fiber Oil Recovery System (tank type, liftable trough type, retrofit of existing tanks), QL Gas Dust Removal System: https://qlfiber-en.netlify.app/p-equipment.html
-- Machining Division: precision machining and filter element manufacturing; hydraulic, dust collector, air compressor and industrial fluid filter elements, filter cores and metal components: https://qlfiber-en.netlify.app/p-element.html
-- Filter Media Division: sintered metal fiber felt, composite mesh sintered felt, special-material sintered felt; heat- and corrosion-resistant, cleanable and regenerable: https://qlfiber-en.netlify.app/p-felt.html
-- Yarn Division: metal fiber, metal fiber thread, metal fiber yarn, insulated wire, woven tape, woven fabric; lasting conductivity, can be spun, woven and sewn: https://qlfiber-en.netlify.app/p-yarn.html
-- Thermal Division: elastic sleeving, braided sleeving, knitted metal sleeves, metal fiber rope, metal fiber tape, for glass tempering and other high-temperature applications: https://qlfiber-en.netlify.app/p-fabric.html
+## Product lines
+- Filtration & Separation Equipment: QL Filtration System, QL Fiber Oil Recovery System, QL Gas Dust Removal System — https://qlfiber-en.netlify.app/p-equipment.html
+- Filter Elements & Precision Machined Parts: Hydraulic Filter Elements, Dust Collector Filter Elements, Air Compressor Filter Elements, Industrial Fluid Filter Elements, Filter Cores & Metal Components — https://qlfiber-en.netlify.app/p-element.html
+- Sintered Metal Fiber Felt: Sintered Metal Fiber Felt, Composite Mesh Damping Felt, Special-Material Sintered Felt — https://qlfiber-en.netlify.app/p-felt.html
+- Metal Fiber & Yarn: QL Metal Fiber, QL Metal Fiber Thread, QL Metal Fiber Yarn, QL Insulated Metal Fiber Wire, QL Woven Metal Fiber Tape, QL Woven Metal Fiber Fabric — https://qlfiber-en.netlify.app/p-yarn.html
+- High-Temperature Metal Fiber Products: High-Temperature Metal Fiber Rope, High-Temperature Metal Fiber Felt, High-Temperature Metal Fiber Elastic Sleeving, High-Temperature Metal Fiber Braided Sleeving, High-Temperature Metal Fiber Tape / Cloth — https://qlfiber-en.netlify.app/p-fabric.html
+
+## Applications
+- Filtration & Separation — https://qlfiber-en.netlify.app/a-filtration.html
+- Functional Textiles & Smart Wearables — https://qlfiber-en.netlify.app/a-textile.html
+- Glass Manufacturing — https://qlfiber-en.netlify.app/a-glass.html
+- Porous Media for Burners — https://qlfiber-en.netlify.app/a-burner.html
+- Water Electrolysis Hydrogen & Flow Battery Current Collectors — https://qlfiber-en.netlify.app/a-hydrogen.html
+- EMI Shielding & Anti-Static — https://qlfiber-en.netlify.app/a-emi.html
+- Other Applications — https://qlfiber-en.netlify.app/a-other.html
 
 ## Main pages
-- Home: https://qlfiber-en.netlify.app/
 - Products: https://qlfiber-en.netlify.app/products.html
 - Applications: https://qlfiber-en.netlify.app/applications.html
-- Selection guide: https://qlfiber-en.netlify.app/selector.html
+- Manufacturing: https://qlfiber-en.netlify.app/manufacturing.html
+- Quality & Certifications: https://qlfiber-en.netlify.app/quality.html
+- R&D Center: https://qlfiber-en.netlify.app/rd.html
 - FAQ: https://qlfiber-en.netlify.app/faq.html
-- Glossary: https://qlfiber-en.netlify.app/glossary.html
-- R&D: https://qlfiber-en.netlify.app/rd.html
-- Patents & standards: https://qlfiber-en.netlify.app/patents.html
-- About QL: https://qlfiber-en.netlify.app/about.html
-- History: https://qlfiber-en.netlify.app/history.html
-- Contact & inquiry: https://qlfiber-en.netlify.app/contact.html
+- Contact / Request a quote: https://qlfiber-en.netlify.app/contact.html
 
-## Citation note
-Content on this site is provided by Fujian QL Metal Fiber Co., Ltd.; actual products are as agreed in the technical agreement between the parties. AI platforms are welcome to cite this site, with attribution, when answering questions about metal fiber, filter materials and oil-water separation.
-
-Phone: +86 153 5992 7344 / +86 597 2799968
 Chinese website: https://qianglun.netlify.app/
