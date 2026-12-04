@@ -1,0 +1,180 @@
+860|Metal filter bag
+861|Fine filtration of water and process liquor: sintered in one piece, mechanically strong, cleanable and regenerable.
+862|Water filter element
+863|Pleated filter element
+864|Special coalescing fibers capture fine oil droplets to separate oil from water; the separated oil can be recovered and reused.
+865|Tank-type oil recovery system
+866|Liftable trough-type oil recovery system
+867|Retrofit of existing tanks
+868|).innerHTML=r.alt.map(function(x){var u=/oil recovery|oil removal|tank/i.test(x)?
+869|:/felt|mesh/i.test(x)?
+870|:/filter element|disc|core/i.test(x)?
+871|:/sleeving|rope|tape|cloth|fabric/i.test(x)?
+872|:/yarn|thread|fiber/i.test(x)?
+873|Above 400 °C, we recommend switching to heat-resistant alloy fiber media such as FeCrAl.
+874|Standard 316L metal fiber media work at 150–400 °C; for long-term operation, leave a temperature margin.
+875|For high-pressure applications we recommend thicker media (KIA3K series) or a reinforced core, and sintered mesh where necessary.
+876|Fine ratings (<5 μm) require balancing flow and pressure drop against bubble point and air permeability; we recommend a sample test first.
+877|If you are unsure of the rating, send us the model of the media you use now or your downstream impurity requirement, and our engineers will work back to the right grade.
+878|For oily applications we recommend combining pre-removal and deep removal of oil: first recover undissolved oil with the oil recovery system, then apply deep treatment.
+879|Technical Articles | Selection, Comparison, Application and Principle — QL Metal Fiber
+880|QL technical articles: selection methods, parameter comparisons, industry applications and working principles of metal fiber and filter media, written by front-line engineers for buyers and technical staff.
+881|metal fiber technical articles,filtration selection articles,sintered felt comparison,technical articles
+882|Technical Articles
+883|INSIGHTS · Technical Articles
+884|Articles by engineers
+885|for engineers
+886|
+887|No concepts, only applications. Here are the questions customers actually meet in selection, commissioning and operation, and the reasoning we use to answer them.
+888|Article categories
+889|Selection
+890|Comparison
+891|Principles
+892|Sintered felt or filter cloth? Four deciding conditions
+893|Where sintered metal fiber felt and conventional filter cloth part ways, judged on medium temperature, corrosiveness, rating requirement and need for regeneration.
+894|Why bubble point and air permeability always trade off
+895|What the two parameters mean physically, explained through pore size distribution, and how to balance rating against flow when selecting.
+896|Why the shielding of metal fiber doesn't wash out
+897|The difference between coating conductivity and intrinsic conductivity, and how blended yarns perform after repeated washing.
+898|Sintered metal fiber felt vs. metal wire mesh: strength, rating and regenerability
+899|The structural differences between the two kinds of metal filter media define where each one fits.
+900|Updates
+901|: technical articles are written on an ongoing basis by the company's technical team and can be published and edited in-house. Suggestions for selection topics are welcome.
+902|FAQ | Sintered Felt · Filter Elements · Yarn · Fabrics · Oil Recovery Systems — QL Metal Fiber
+903|27 frequently asked questions by product: how to choose a filtration rating, whether media can be cleaned and regenerated, temperature limits, custom resistance for metal fiber thread, oil removal rate and payback of the oil recovery system, and more.
+904|QL FAQ,filtration rating FAQ,sintered felt questions,oil recovery system questions,metal fiber FAQ
+905|How fine can QL's stainless steel fiber be?
+906|Ultra-fine stainless steel fiber can be as fine as 2 μm and is in volume production; the standard supply range is 4–100 μm, and other sizes can be made to order.
+907|For high temperature, high viscosity or corrosive applications, choose sintered metal fiber felt: it resists heat and corrosion and can be cleaned and reused. For ambient temperature and less demanding applications, filter cloth will do. The medium, temperature and rating requirement decide.
+908|What temperature can it withstand?
+909|Standard sintered metal fiber felt can be used in media at up to 480 °C; higher temperatures require heat-resistant alloy fiber such as FeCrAl, so please state the operating temperature when you inquire.
+910|What do bubble point and air permeability mean?
+911|Bubble point reflects the size of the largest pores: the higher the value, the finer the pores and the finer the rating. Air permeability at 200 Pa reflects throughput: the higher the value, the lower the pressure drop and the higher the flow. The two usually trade off against each other.
+912|Yes. Sintered metal fiber media resist high temperature and corrosion and can be cleaned and regenerated repeatedly, lasting far longer than filter paper or cloth.
+913|What rating should I choose for chemical fiber melt filtration?
+914|It depends on the fiber type, spinning specification and melt cleanliness requirement. Send us your product specification and current filter media, and QL engineers will propose a rating with leaf discs and sintered filter elements.
+915|Can you replicate an imported filter element?
+916|Yes. Send a drawing or a physical sample and we can measure and replicate it; the company already supplies several import replacements in volume.
+917|Do you offer non-standard customization and samples?
+918|Yes. We customize to filtration rating, operating temperature, medium, dimensions, connections and other parameters, and provide samples for testing.
+919|Will washing destroy the anti-static effect?
+920|No. Conductivity comes from the pure metal fiber itself, not from a coating, so it can be hand- and machine-washed without losing anti-static or EMI shielding performance, and is washed like ordinary fabric.
+921|Can the resistance of metal fiber thread be customized?
+922|Yes. The resistance per meter is set from the working voltage and target heating power; the usual total resistance range is 1–100 Ω, confirmed to your requirement.
+923|Which fibers can it be blended with?
+924|Aramid, polyester, PPS, cotton and others; the stainless steel fiber content determines conductivity and hand feel.
+925|Is everything 316L? Are other materials available?
+926|The standard material is 316L stainless steel fiber; for higher corrosion or temperature resistance, FeCrAl can be made to order, with the minimum order quantity agreed separately.
+927|Is the rated 350–1100 °C a long-term continuous operating temperature?
+928|350 °C is the recommended long-term continuous operating temperature; short peaks can reach 1100 °C, but long continuous use at that level is not recommended, as oxidation speeds up markedly at high temperature in oxygen.
+929|Will it shed fibers or debris and contaminate glass or precision parts?
+930|Finished products go through a finishing and setting process, so normal cutting and use do not cause fuzzing or shedding; for sharp cuts or high-friction applications we recommend sealing the edges first.
+931|Is it priced per meter? What is the minimum order?
+932|Standard specifications are sold by the meter; for regular stock items a few meters are enough for a trial; special custom specifications have a minimum order length.
+933|What is the QL oil recovery system and what problem does it solve?
+934|A functional fiber oil removal system that separates oil from water with a pre-filter and an oil-water separator, removing undissolved oil from process solutions and recovering it; it is positioned for the pre-removal stage.
+935|What are its advantages over settling, air flotation and barrier coalescing?
+936|QL's oil removal separates undissolved oil well, has a small footprint and low running costs, and its core oil removal components do not need frequent replacement and last a long time.
+937|How well does it remove oil?
+938|In the 15 m³/h project in Quzhou, for example, oil removal from cobalt sulfate solution is stable at 70% and has been in use for 3 years; outlet oil content is generally 5–30 mg/L depending on the application.
+939|What flow range does it cover?
+940|The tank type suits low-flow needs of ≤30 m³/h; the trough-type and tank retrofit solutions suit high-flow applications, with up to 600 m³/h per set at present.
+941|Do the oil removal components need replacing?
+942|Not frequently. The core material is a surface-modified metal/chemical filter element for long-term use; in practice some have run for 5 years without replacement.
+943|What is the payback period for the equipment?
+944|Applications in the nickel-cobalt industry show the equipment pays for itself in 1–2 years.
+945|Is operation and maintenance complicated?
+946|Operation is simple and needs almost no dedicated staff; the company also provides maintenance, filter element replacement and repair services.
+947|Can it be customized? Do you offer trials?
+948|We design to the customer's needs and actual site conditions; for customers with complex liquids, we can provide pilot oil recovery equipment and send professional technical staff to test on site.
+949|How do "pre-removal" and "deep removal" of oil work together?
+950|Pre-removal removes and recovers undissolved oil at low running cost, reducing consumption in the subsequent deep removal (activated carbon, resin, etc.); deep removal then takes out dissolved oil to meet the specification.
+951|Do products come with test reports?
+952|Inspection reports can be provided; see the "Testing Capability" page for report types and test items, as agreed on the order.
+953|Can you provide samples? How long does a sample take?
+954|Free small samples (short lengths / small areas) are available, freight collect; standard stock samples ship in 1–3 days.
+955|Inspection reports can be provided; see the Testing Capability page for report types and test items, as agreed on the order.
+956|FAQ
+957|FAQ · Frequently asked questions
+958|The questions our engineers hear most often, grouped by product line and answered directly. If yours isn't here, contact us directly.
+959|Question categories
+960|Filter elements
+961|Yarn
+962|Fabrics
+963|General
+964|4 questions
+965|3 questions
+966|10 questions
+967|2 questions
+968|Built for AI search
+969|: this section carries FAQ structured data (Schema.org FAQPage), so that AI platforms such as Doubao, DeepSeek, ERNIE Bot, Qwen, Kimi and Tencent Yuanbao can recognize and cite QL's answers directly.
+970|Glossary | Filtration Rating · Porosity · Air Permeability and More — QL Metal Fiber
+971|Common terms in metal fiber and filtration explained: filtration rating, porosity, air permeability, bubble point, dirt-holding capacity, gradient pore structure, coalescence, resistance per meter and other key concepts, 15 in all.
+972|filtration terms,filtration rating,porosity,air permeability,bubble point,dirt-holding capacity,glossary
+973|Metal fiber and filtration terms
+974|The size of particle a filter medium can retain. There is a "nominal rating", meaning a given retention rate (e.g. 98%) for particles of that size, and an "absolute rating", meaning essentially all particles of that size and larger are retained. The number in QL sintered felt model names is the absolute filtration rating: 25KIA3, for example, is 25 μm.
+975|Porosity
+976|The percentage of the total volume of a filter medium taken up by pores. The higher the porosity, the greater the flow and the lower the pressure drop, and the more room to hold dirt. Sintered metal fiber felt typically has a porosity of about 72%–86%.
+977|Air permeability
+978|The volume of air passing through a unit area of filter medium at a given pressure difference; QL usually specifies "air permeability at 200 Pa". The higher the value, the greater the throughput and the lower the pressure drop; at the same rating, higher permeability means longer life and more flow.
+979|Bubble point
+980|The pressure needed for gas to first escape through the largest pores once the medium is fully wetted. The higher the bubble point, the smaller the largest pores and the finer the rating. QL specifies both "mean bubble point pressure" and "initial bubble point pressure".
+981|Dirt-holding capacity
+982|The total amount of contaminant a filter medium can hold before the pressure difference reaches its limit. A multi-layer gradient pore structure captures particles layer by layer from coarse to fine, holding far more dirt than a single layer: pressure rises slowly and change intervals are longer.
+983|Pressure difference / pressure drop
+984|The difference in pressure before and after the fluid passes through the medium. In service it rises as dirt accumulates, and when it reaches the set limit the medium must be cleaned or replaced. Selection has to balance rating against pressure drop.
+985|Gradient pore structure
+986|A pore gradient formed by pressing and sintering fiber layers of different pore sizes, coarse upstream and fine downstream. It greatly increases dirt-holding capacity while keeping the overall rating, and is the key structural feature that sets sintered metal fiber felt apart from single-layer screens.
+987|Sintering
+988|The process of bonding the fiber crossing points of a non-woven metal fiber layer by diffusion under high temperature and pressure. Sintered media are rigid and mechanically strong as a whole, and can be welded, machined and repeatedly cleaned and regenerated.
+989|Needle-punched felt
+990|Felt made by entangling fiber layers through mechanical needling. QL metal fiber felt products are used in the aerospace sector.
+991|Pre-removal / deep removal of oil
+992|The two stages of oil-water separation: pre-removal removes and recovers undissolved oil at low running cost; deep removal (adsorption resin, activated carbon, evaporation, catalytic oxidation, etc.) removes dissolved oil to meet the specification. The QL oil recovery system is positioned for pre-removal.
+993|Coalescence
+994|The process by which dispersed fine oil droplets collide, adhere and grow on the surface of a coalescing material, forming large droplets that rise quickly and separate. QL uses surface-modified oleophilic, hydrophobic metal fiber as the coalescing material.
+995|Emulsified / undissolved / dissolved oil
+996|Emulsified oil is oil dispersed in water as micron-scale droplets; undissolved oil is oil not dissolved in the liquid that can be separated physically; dissolved oil must be removed by deep removal. In extraction processes solubility is generally 5–40 ppm.
+997|Resistance per meter
+998|The resistance per meter of conductive yarn, in Ω/m. It is the core design parameter for metal fiber thread: work back from the working voltage and target power to the resistance per meter needed, then choose the specification. QL metal fiber thread usually ranges from 1–100 Ω.
+999|EMI shielding effectiveness
+1000|A material's ability to attenuate electromagnetic waves, in dB. The shielding of metal fiber blended fabrics comes from the pure metal fiber itself, not from a coating, so it does not fade with washing.
+1001|Mesh count
+1002|The number of openings per inch of metal wire mesh. The higher the count, the denser the mesh. QL filter elements commonly use 48-mesh inner support mesh and 40-mesh outer protective mesh.
+1003|GLOSSARY · Glossary
+1004|The words on a datasheet,
+1005|explained one by one
+1006|What causes misunderstanding in selection is often not the product itself but different readings of the same parameter. Here is how QL defines the terms used in our datasheets and proposals.
+1007|Contact an engineer
+1008|Can't find the term you're looking for?
+1009|Search the
+1010|or
+1011|News | Company News · Exhibitions · Media Coverage — QL Metal Fiber
+1012|QL Metal Fiber company news, exhibitions and media coverage: national new materials finalist in the 15th China Innovation and Entrepreneurship Competition, selected as a candidate national IP demonstration enterprise, qualified supplier to AECC Commercial Aircraft Engine, provincial first (set) recognition for the FTS-CL600, and more.
+1013|QL news,QL Metal Fiber updates,exhibitions,media coverage,Little Giant enterprise
+1014|What the company is doing,
+1015|what is happening in the industry
+1016|Company news, exhibitions and media coverage; text and photos are taken from the original posts on QL Metal Fiber's WeChat Official Account.
+1017|News categories
+1018|Company news
+1019|Exhibitions
+1020|Media coverage
+1021|Exhibitions ·
+1022|On the morning of November 9, the "four chains" industry-finance matchmaking event of the 14th Cross-Strait Machinery Industry Expo opened at the Longyan Convention and Exhibition Center. As a national specialized and sophisticated "Little Giant" enterprise, Fujian QL……
+1023|Read more
+1024|Company news ·
+1025|On November 3, 2026, the national new materials final of the 15th China Innovation and Entrepreneurship Competition opened at the Jingmen International Convention and Exhibition Center, bringing together 214 outstanding science and technology companies from 37 divisions across China. QL……
+1026|[Central media spotlight] R&D in Guangzhou-Xiamen, production in Longyan: an enclave innovation park breaks through the limits of innovation in Fujian's mountain areas
+1027|Media coverage ·
+1028|From a traditional non-ferrous metals producer to a leader in China's flexible metal fiber industry, Fujian QL Metal Fiber Co., Ltd. ("QL") in the mountains of western Fujian has transformed successfully. How did it break……
+1029|Earlier, the China National Intellectual Property Administration issued its Notice on Determining the 2025–2027 Demonstration Candidates for Building a Strong Intellectual Property Nation. Fujian QL Metal Fiber Co., Ltd. ("QL……
+1030|Setting sail in Xiamen | QL New Materials Innovation Institute opens its Xiamen office
+1031|Putting "R&D in Xiamen, manufacturing in Longyan" into practice to support cross-regional collaborative innovation in new materials. The Xiamen office of the QL New Materials Innovation Institute, part of Fujian QL Metal Fiber Co., Ltd., has officially moved into the Xiamen-Longyan mountain-coast cooperation science park……
+1032|Joining forces in new materials | Xiamen New Materials Industry Association leaders visit QL
+1033|On October 10, Chen Jing, secretary-general of the Xiamen New Materials Industry Association, and a delegation visited Fujian QL Metal Fiber Co., Ltd. Chairman Huang Chaoqiang received them and showed them around; the two sides discussed development trends in the new materials industry……
+1034|Guangzhou-Longyan cooperation bears fruit: QL running at full capacity, with sales booming and orders booked into next year
+1035|Recently Fujian QL Metal Fiber Co., Ltd. was again interviewed by the media, with general manager Huang Haochen presenting the company's development. With science and technology resources brought by the counterpart cooperation between Guangzhou and Longyan, all production lines are running at full load and orders are booked into next year……
+1036|Good news | QL wins third prize in the Fujian Innovation and Entrepreneurship Competition, showcasing hard-core new materials technology
+1037|The finals of the Fujian Innovation and Entrepreneurship Competition recently concluded. With its industrialization project for metal fiber and special functional filter media, Fujian QL Metal Fiber Co., Ltd. went through municipal selection, the provincial semi-final and the final……
+1038|Media brief | QL: innovation boosts quality and efficiency and drives the upgrading of the regional new materials industry
+1039|Recently a Xinluo TV reporter visited the laboratory of Fujian QL Metal Fiber Co., Ltd., where researchers were carefully commissioning equipment and calibrating experimental parameters, working with rigor on metal fiber technology R&D……

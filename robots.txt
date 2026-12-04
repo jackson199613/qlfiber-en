@@ -1,20 +1,20 @@
+# Fujian QL Metal Fiber Co., Ltd. · English website
 User-agent: *
 Allow: /
+# test reports and other documents are sent on request, not indexed
+Disallow: /files/
 
-# AI crawlers explicitly allowed
+User-agent: Googlebot
+Allow: /
+User-agent: bingbot
+Allow: /
 User-agent: GPTBot
 Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 User-agent: ClaudeBot
 Allow: /
-User-agent: Claude-Web
-Allow: /
 User-agent: PerplexityBot
-Allow: /
-User-agent: Google-Extended
-Allow: /
-User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://qlfiber-en.netlify.app/sitemap.xml

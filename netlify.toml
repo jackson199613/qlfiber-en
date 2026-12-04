@@ -30,61 +30,321 @@
   [headers.values]
     Cache-Control = "public, max-age=86400"
 
+# Redirects mirror the Chinese site (content parity, client 2026-12-04), plus old English-only pages
 [[redirects]]
   from = "/home"
   to = "/index.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/sitemap"
   to = "/sitemap.html"
   status = 301
+  force = true
 
-# 撤下的旧公司新闻，旧链接转到新闻列表
 [[redirects]]
-  from = "/article-4.html"
-  to = "/news.html"
+  from = "/files/*"
+  to = "/404.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "/platforms.html"
+  to = "/rd.html"
   status = 301
+  force = true
 
 [[redirects]]
-  from = "/article-6.html"
-  to = "/news.html"
+  from = "/platforms"
+  to = "/rd.html"
   status = 301
+  force = true
 
-# 2026.12.01 client 7.0: application know-how articles withdrawn
 [[redirects]]
-  from = "/article-2.html"
+  from = "/specs.html"
+  to = "/products.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/specs"
+  to = "/products.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/downloads.html"
+  to = "/products.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/downloads"
+  to = "/products.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/encyclopedia.html"
+  to = "/glossary.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/encyclopedia"
+  to = "/glossary.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/qa.html"
+  to = "/faq.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/qa"
+  to = "/faq.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-detail.html"
+  to = "/p-felt.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-detail"
+  to = "/p-felt.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/news-20.html"
   to = "/news.html"
   status = 301
   force = true
 
 [[redirects]]
-  from = "/article-2"
+  from = "/news-20"
   to = "/news.html"
   status = 301
   force = true
 
 [[redirects]]
   from = "/article-3.html"
-  to = "/news.html"
+  to = "/insights.html"
   status = 301
   force = true
 
 [[redirects]]
   from = "/article-3"
-  to = "/news.html"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-4.html"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-4"
+  to = "/insights.html"
   status = 301
   force = true
 
 [[redirects]]
   from = "/article-5.html"
-  to = "/news.html"
+  to = "/insights.html"
   status = 301
   force = true
 
 [[redirects]]
   from = "/article-5"
-  to = "/news.html"
+  to = "/insights.html"
   status = 301
   force = true
 
+[[redirects]]
+  from = "/article-7.html"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/article-7"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/culture.html"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/culture"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/investor.html"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/investor"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/company.html"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/company"
+  to = "/about.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/technology.html"
+  to = "/rd.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/technology"
+  to = "/rd.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/resources.html"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/resources"
+  to = "/insights.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-fiber.html"
+  to = "/p-yarn.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-fiber"
+  to = "/p-yarn.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-textile.html"
+  to = "/p-fabric.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/p-textile"
+  to = "/p-fabric.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-automotive.html"
+  to = "/applications.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-automotive"
+  to = "/applications.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-specialty.html"
+  to = "/applications.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-specialty"
+  to = "/applications.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-more.html"
+  to = "/a-other.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-more"
+  to = "/a-other.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-textiles.html"
+  to = "/a-textile.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-textiles"
+  to = "/a-textile.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thanks.html"
+  to = "/index.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thanks"
+  to = "/index.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-aero.html"
+  to = "/applications.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-auto.html"
+  to = "/applications.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/:page"
+  to = "/:page.html"
+  status = 200
+  force = false
+
+# anything else: 404 page
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404

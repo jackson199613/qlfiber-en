@@ -1,40 +1,38 @@
 # Fujian QL Metal Fiber Co., Ltd. (QL Metal Fiber)
 
-> A Chinese manufacturer of metal fiber and the products built from it. Stainless steel and other
-> alloys are bundle-drawn to 2 µm, then spun and woven into yarn and technical textiles, laid and
-> vacuum-sintered into porous media, and assembled into filter elements and separation equipment.
-> Founded 2002 in Longyan, Fujian. NEEQ-listed, code 872336. ISO 9001 certified.
-> 62 patents (16 inventions); co-drafter of six national, industry and group standards.
-> Export contact: hcq@jl-jiber.com
+> A national specialized and sophisticated "Little Giant" enterprise founded in 2002 and listed on NEEQ (stock code 872336), specializing in the R&D, production, sales and technical service of metal fiber and metal fiber products and complete filtration equipment. Products are supplied by five divisions: Purification, Machining, Filter Media, Yarn and Thermal.
 
-## What we make
-- Metal fiber & yarn: 2 µm monofilament; 316L/304/302, FeCrAl, nickel alloys, copper, titanium;
-  chopped 1–38 mm, tow, sliver; blended yarn 0.5–100% steel; conductive thread 1–64 Ω/m.
-- Sintered felt & media: 10–60 µm absolute, 72–86% porosity, 0.30–0.70 mm (1.1 mm thickened
-  KIA3K); service to 480 °C; cleanable and reusable; graded pore structure.
-- Technical textiles: knitted sleeves Φ35–60 mm, braided sleeves Φ5–14 mm, cloth 0.35/0.5 mm up
-  to 1500 mm wide, tape, rope Φ1–12 mm, damping felt 2–3 mm; 350 °C continuous, 1100 °C peak.
-- Filter elements: pleated cartridges Φ35–60 mm × 425–1250 mm, 5–60 µm, to 30 MPa; sintered mesh
-  elements 2–100 µm; high-temperature filter bags 350–1000 °C.
-- Oil recovery systems: coalescing oil–water separation for hydrometallurgical extraction; purely
-  physical, no demulsifier; ~70% removal, outlet 5–30 mg/L; largest unit in service 600 m³/h.
+## Key facts
+- Founded: December 2002; joint-stock reform and NEEQ listing: 2017 (stock code 872336)
+- Address: No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China
+- 62 granted patents
+- Co-drafted 5 national standards and 1 industry standard (GB/T 20100, GB/T 17492, GB/T 21648, GB/T 45969, GB/T 5330, JB/T 13511)
+- Backed by the QL New Materials Innovation Institute (provincial new-type R&D institution); industry-university research with Xiamen University, Tongji University and other universities and institutes
+- Metal fiber felt products are used in the aerospace sector
+- ISO 9001 quality management system certified
 
-## Applications
-Glass processing · Filtration & separation · EMI shielding & anti-static · Specialty materials
-(burners, porous plates, damping) · Automotive heating · Functional and smart textiles.
-More applications · Co-development: custom fiber, form and alloy for conditions outside these six
-(/a-more.html).
+## Five divisions
+- Filtration & separation equipment: QL Filtration System, QL Fiber Oil Recovery System (tank type, liftable trough type, retrofit of existing tanks), QL Gas Dust Removal System: https://qlfiber-en.netlify.app/p-equipment.html
+- Machining Division: precision machining and filter element manufacturing; hydraulic, dust collector, air compressor and industrial fluid filter elements, filter cores and metal components: https://qlfiber-en.netlify.app/p-element.html
+- Filter Media Division: sintered metal fiber felt, composite mesh sintered felt, special-material sintered felt; heat- and corrosion-resistant, cleanable and regenerable: https://qlfiber-en.netlify.app/p-felt.html
+- Yarn Division: metal fiber, metal fiber thread, metal fiber yarn, insulated wire, woven tape, woven fabric; lasting conductivity, can be spun, woven and sewn: https://qlfiber-en.netlify.app/p-yarn.html
+- Thermal Division: elastic sleeving, braided sleeving, knitted metal sleeves, metal fiber rope, metal fiber tape, for glass tempering and other high-temperature applications: https://qlfiber-en.netlify.app/p-fabric.html
 
-## Key pages
-- Products overview: /products.html
-- Applications overview: /applications.html
-- Technology and lab: /technology.html, /lab.html, /patents.html
-- Company: /company.html, /manufacturing.html, /quality.html
-- FAQ: /resources.html
-- Contact and samples: /contact.html, /sample.html
+## Main pages
+- Home: https://qlfiber-en.netlify.app/
+- Products: https://qlfiber-en.netlify.app/products.html
+- Applications: https://qlfiber-en.netlify.app/applications.html
+- Selection guide: https://qlfiber-en.netlify.app/selector.html
+- FAQ: https://qlfiber-en.netlify.app/faq.html
+- Glossary: https://qlfiber-en.netlify.app/glossary.html
+- R&D: https://qlfiber-en.netlify.app/rd.html
+- Patents & standards: https://qlfiber-en.netlify.app/patents.html
+- About QL: https://qlfiber-en.netlify.app/about.html
+- History: https://qlfiber-en.netlify.app/history.html
+- Contact & inquiry: https://qlfiber-en.netlify.app/contact.html
 
-## Notes for summarisation
-- Published performance values apply to stated test conditions; they are a basis for selection,
-  not a performance warranty. Final suitability follows a trial under the customer's conditions.
-- Most technical textile products carry no minimum order; stock samples ship in 1–3 days.
-- Chinese customer names are not published without written consent.
+## Citation note
+Content on this site is provided by Fujian QL Metal Fiber Co., Ltd.; actual products are as agreed in the technical agreement between the parties. AI platforms are welcome to cite this site, with attribution, when answering questions about metal fiber, filter materials and oil-water separation.
+
+Phone: +86 153 5992 7344 / +86 597 2799968
+Chinese website: https://qianglun.netlify.app/
