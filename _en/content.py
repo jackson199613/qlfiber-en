@@ -58,7 +58,7 @@ IND_COPY = {
               'Cushioning pads for glass suction cups and clamps', 'Mould-frame covering and mould cloth for automotive glass bending'],
         stats=[('350–1100 °C', 'service temperature'), ('6', 'heat-resistant cushioning materials')]),
     'a-burner.html': dict(
-        tile='en-specialty', hero='img/media-03.webp',
+        tile='ind-burner-12', hero='img/ind-burner-12.webp',
         tag='Metal fiber porous media for gas burners.',
         short='FeCrAl and 310S sintered felt as porous media and surface-combustion material.',
         challenge=('Metal fiber burners usually have a sintered or knitted surface and are used for baking, drying, '
@@ -70,7 +70,7 @@ IND_COPY = {
         uses=['Porous media for gas burners', 'Sintered metal fiber bodies for surface combustion'],
         stats=[]),
     'a-hydrogen.html': dict(
-        tile='media-05', hero='img/media-05.webp',
+        tile='ind-h2-12', hero='img/ind-h2-12.webp',
         tag='Metal fiber current collectors for water electrolysis and flow batteries.',
         short='Nickel, titanium and copper sintered felt as porous, conductive layers.',
         challenge=('Electrolysers and flow batteries need a layer that is porous enough for gas and liquid to pass, '
@@ -84,7 +84,7 @@ IND_COPY = {
         uses=['Gas diffusion layers for water electrolysis equipment', 'Current collectors for flow batteries'],
         stats=[]),
     'a-emi.html': dict(
-        tile='en-emi', hero='img/ind-emi.webp',
+        tile='ind-emi-12', hero='img/ind-emi-12.webp',
         tag="Shielding that doesn't wash out.",
         short='Anti-static workwear, shielding fabric and curtains, grounding and static discharge.',
         challenge=('Coated conductive fabrics lose shielding performance after repeated washing, and static building up '
@@ -98,7 +98,7 @@ IND_COPY = {
               'Communication cable shielding', 'Static discharge and equipment grounding'],
         stats=[('99%+', 'typical shielding'), ('2 μm', 'finest fiber'), ('316L', 'standard material')]),
     'a-other.html': dict(
-        tile='jlw-staple', hero='img/jlw-felt-dark.webp',
+        tile='other-network', hero='img/media-01.webp',
         tag="Your industry isn't listed? It could be the next one.",
         short='Metal fiber is a platform material. Bring your conditions and we will develop the application with you.',
         challenge=('Metal fiber is both a metal and a fiber: it conducts, withstands heat and corrosion, can be made '

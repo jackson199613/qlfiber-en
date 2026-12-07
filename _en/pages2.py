@@ -289,7 +289,7 @@ def news_pages():
 ARTS = [('article-1', 'Selection', 'Sintered felt or filter cloth? Four deciding conditions', 'How to choose between sintered metal fiber felt and filter cloth by temperature, corrosiveness, rating and regeneration — with a quick reference table.', 'img/sem-felt-01.webp'),
         ('article-2', 'Comparison', 'Why bubble point and air permeability always trade off', 'What the two datasheet numbers mean, shown with measured KIA3 series data, and how to use them in selection.', 'img/micro-network.webp'),
         ('article-6', 'Principles', "Why the shielding of metal fiber doesn't wash out", 'Coating versus intrinsic conductivity, and what the blend ratio decides in anti-static and shielding fabrics.', 'img/micro-drawing.webp'),
-        ('article-8', 'Comparison', 'Sintered metal fiber felt vs. metal wire mesh', 'Depth versus surface filtration, dirt-holding capacity, strength and backwashing compared — and how the two work together.', 'img/jl-felt-stack.webp')]
+        ('article-8', 'Comparison', 'Sintered metal fiber felt vs. metal wire mesh', 'Depth versus surface filtration, dirt-holding capacity, strength and backwashing compared — and how the two work together.', 'img/media-05.webp')]
 
 
 def article_body(slug):
@@ -433,7 +433,7 @@ def sample():
                 'sample.html', schema=[crumbs_ld([('Request a Sample', None)])]) + header('sample.html') + phero(
         'Samples', 'Test it on <mark>your own line</mark> first',
         'Free small samples of standard stock items (freight collect), usually shipped within 1–3 days. For complex applications we can send technical staff to test on site.',
-        [('Request a Sample', None)], img='img/jl-felt-fan.webp') + f'''
+        [('Request a Sample', None)], img='img/media-03.webp') + f'''
 <section class="sec"><div class="wrap rfq-g">
   <div class="rfq-t">
     <p class="eyebrow">Sample policy</p><h2>How samples work</h2>

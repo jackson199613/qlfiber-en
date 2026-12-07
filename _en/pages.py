@@ -40,7 +40,8 @@ KW_EN = {
     "yarn": ["Stainless steel fiber", "Conductive", "Anti-static", "EMI shielding", "Heat resistant", "Washable", "Flex resistant"],
     "thermo": ["Heat resistant", "Corrosion resistant", "Wear resistant", "Anti-static", "Soft, no shedding", "Glass tempering"],
 }
-LINE_IMG = {"purify": "img/fts-scene-01.webp", "machining": "img/jl-cartridge-set.webp", "media": "img/jl-felt-fan.webp",
+# 2026.12.07 CN 12.0 item 7: AI renders replaced by real photos from the client materials
+LINE_IMG = {"purify": "img/fts-scene-01.webp", "machining": "img/art-pleat-12.webp", "media": "img/media-05.webp",
             "yarn": "img/yarn-real-set.webp", "thermo": "img/yarn-glassbelt.webp"}
 LINE_FAQ = {"purify": "Oil recovery & filtration systems", "machining": "Filter media & elements", "media": "Filter media & elements",
             "yarn": "Fiber, yarn & textiles", "thermo": "Fiber, yarn & textiles"}
@@ -338,9 +339,9 @@ def other_page(i, c):
     cards = ''.join(pcard(PBY[(k, pid)][0], PBY[(k, pid)][1], label=lab) for k, pid, lab in i['prods'])
     html = head('Other Applications & Co-Development | QL Metal Fiber',
                 "Metal fiber conducts, withstands heat and corrosion, can be made porous and can be spun and woven. Your industry isn't listed? Bring your conditions and develop the application with QL.",
-                i['file'], og_img='img/jlw-staple.webp', schema=[crumbs_ld([('Applications', 'applications.html'), ('Other Applications', None)])]) + header(i['file']) + phero(
+                i['file'], og_img='img/other-network.webp', schema=[crumbs_ld([('Applications', 'applications.html'), ('Other Applications', None)])]) + header(i['file']) + phero(
         'Other applications · co-development', "Your industry isn't listed? <mark>It could be the next one.</mark>", esc(c['challenge']),
-        [('Applications', 'applications.html'), ('Other Applications', None)], img='img/jlw-staple.webp',
+        [('Applications', 'applications.html'), ('Other Applications', None)], img='img/media-01.webp',
         actions=[('Tell us your idea', 'contact.html#rfq', 'btn-y')]) + f'''
 <section class="sec"><div class="wrap">
   {sh('Why metal fiber', 'One fiber, the properties of metal and textile', 'Combine these properties and the possible uses go far beyond the industries we list.')}

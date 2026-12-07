@@ -68,7 +68,7 @@ FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="
          '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">')
 
 
-def head(title, desc, page, og_img='img/hero-main.webp', schema=None, noindex=False):
+def head(title, desc, page, og_img='img/mfg-fiber-web.webp', schema=None, noindex=False):
     cn = CN_MAP.get(page) or (page if page.startswith(('p-', 'a-', 'news-', 'article-')) else 'index.html')
     url = f'{SITE}/{"" if page == "index.html" else page}'
     org = {"@context": "https://schema.org", "@type": "Organization", "name": CO, "alternateName": "QL Metal Fiber",
@@ -109,7 +109,7 @@ def nav_products():
         items = ''.join(f'<li><a href="{l["file"]}#{p["id"]}">{esc(p["name"])}</a></li>' for p in l['products'])
         cols += f'<div class="mm-col"><a class="mm-h" href="{l["file"]}">{esc(l["name"])}</a><ul>{items}</ul></div>'
     return f'''<div class="mega"><div class="wrap mm-grid">{cols}
-  <div class="mm-side"><img src="img/hero-main.webp" alt="" loading="lazy"><p>Not sure which product fits your process?</p>
+  <div class="mm-side"><img src="img/mfg-fiber-web.webp" alt="" loading="lazy"><p>Not sure which product fits your process?</p>
   <a class="btn btn-y sm" href="contact.html#rfq">Ask an engineer{ARW}</a><a class="lnk" href="products.html">All products{ARW}</a></div>
 </div></div>'''
 
