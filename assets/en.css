@@ -494,6 +494,12 @@ p{color:var(--graphite)}
 }
 .lcard .im{display:block}
 
+/* 2026.12.08 round logo mark: add the ® like the Chinese site's header logo (top-right, outside the ring) */
+.rmk{position:relative;display:inline-flex;flex:none;line-height:0}
+.rmk::after{content:"®";position:absolute;top:-3px;right:-10px;font:700 11px/1 Arial,Helvetica,sans-serif;color:#c0021c}
+.brand .rmk{margin-right:6px}
+#qlintro .qi-mark::after{content:"®";position:absolute;top:calc(var(--qlr)*.02);right:calc(var(--qlr)*-.15);font:700 calc(var(--qlr)*.17)/1 Arial,Helvetica,sans-serif;color:#ffe9a3}
+
 /* intro (generated) */
 html.qi-lock,html.qi-lock body{overflow:hidden}
 #qlintro{position:fixed;inset:0;z-index:9999;background:radial-gradient(120vw 90vh at 50% 50%,#2a2316 0%,#14120e 45%,#0b0a08 100%);overflow:hidden;cursor:pointer;
