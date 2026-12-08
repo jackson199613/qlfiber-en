@@ -58,7 +58,7 @@ IND_COPY = {
               'Cushioning pads for glass suction cups and clamps', 'Mould-frame covering and mould cloth for automotive glass bending'],
         stats=[('350–1100 °C', 'service temperature'), ('6', 'heat-resistant cushioning materials')]),
     'a-burner.html': dict(
-        tile='ind-burner-12', hero='img/ind-burner-12.webp',
+        tile='ind-burner-13', hero='img/ind-burner-13.webp',
         tag='Metal fiber porous media for gas burners.',
         short='FeCrAl and 310S sintered felt as porous media and surface-combustion material.',
         challenge=('Metal fiber burners usually have a sintered or knitted surface and are used for baking, drying, '
