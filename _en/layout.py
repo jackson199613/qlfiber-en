@@ -17,7 +17,7 @@ TEL2 = '+86 597 2799968'
 TEL2_RAW = '+865972799968'
 ADDR = 'No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China'
 CO = 'Fujian QL Metal Fiber Co., Ltd.'
-VER = '20261208'
+VER = '20261208b'
 
 # English page -> Chinese counterpart (for the language switch and hreflang)
 CN_MAP = {'index.html': 'index.html', 'about.html': 'about.html', 'history.html': 'history.html',
@@ -162,7 +162,7 @@ def header(page):
   <span class="tb-r"><a href="mailto:{EMAIL}">{ico('mail')}{EMAIL}</a><a class="hide-s" href="tel:{TEL_RAW}">{ico('phone')}{TEL}</a><a class="lang" href="{CN_SITE}/{cn}" lang="zh-CN" hreflang="zh-CN">{ico('globe')}中文</a></span>
 </div></div>
 <header id="hdr"><div class="wrap hd">
-  <a class="brand" href="index.html" aria-label="QL Metal Fiber home"><span class="rmk"><img src="img/logo-mark.png" alt="QL logo" width="44" height="44"></span><span><b>QL Metal Fiber</b><small>{CO}</small></span></a>
+  <a class="brand" href="index.html" aria-label="QL Metal Fiber home"><img class="lmr" src="img/logo-mark-r.png" alt="QL logo" width="46" height="46"><span><b>QL Metal Fiber</b><small>{CO}</small></span></a>
   <nav class="nav" aria-label="Main"><ul class="nv">
     {it('products', 'Products', 'products.html', nav_products(), True)}
     {it('applications', 'Applications', 'applications.html', nav_apps())}
@@ -285,7 +285,7 @@ def footer():
 <footer class="ft"><div class="wrap">
   <div class="ft-g">
     <div class="ft-b">
-      <a class="brand" href="index.html"><span class="rmk"><img src="img/logo-mark.png" alt="QL logo" width="44" height="44"></span><span><b>QL Metal Fiber</b><small>{CO}</small></span></a>
+      <a class="brand" href="index.html"><img class="lmr" src="img/logo-mark-r.png" alt="QL logo" width="46" height="46"><span><b>QL Metal Fiber</b><small>{CO}</small></span></a>
       <p>Metal fiber, yarn, high-temperature textiles, sintered filter media, filter elements and filtration systems — made in-house in Longyan, China, since 2002.</p>
       <ul class="ft-c"><li>{ico('mail')}<a href="mailto:{EMAIL}">{EMAIL}</a></li><li>{ico('phone')}<span><a href="tel:{TEL_RAW}">{TEL}</a><br><a href="tel:{TEL2_RAW}">{TEL2}</a></span></li><li>{ico('pin')}<span>{ADDR}</span></li></ul>
     </div>

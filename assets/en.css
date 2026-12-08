@@ -494,11 +494,10 @@ p{color:var(--graphite)}
 }
 .lcard .im{display:block}
 
-/* 2026.12.08 round logo mark: add the ® like the Chinese site's header logo (top-right, outside the ring) */
-.rmk{position:relative;display:inline-flex;flex:none;line-height:0}
-.rmk::after{content:"®";position:absolute;top:-3px;right:-10px;font:700 11px/1 Arial,Helvetica,sans-serif;color:#c0021c}
-.brand .rmk{margin-right:6px}
-#qlintro .qi-mark::after{content:"®";position:absolute;top:calc(var(--qlr)*.02);right:calc(var(--qlr)*-.15);font:700 calc(var(--qlr)*.17)/1 Arial,Helvetica,sans-serif;color:#ffe9a3}
+/* 2026.12.08 logo with the ® attached to the ring, same artwork as the Chinese site's header logo (img/logo.png, white-filled copy) */
+.brand img.lmr{width:46px;height:46px;border-radius:0;box-shadow:none}
+@media(max-width:640px){.brand img.lmr{width:40px;height:40px}}
+#qlintro .qi-mark::after{content:"";position:absolute;left:calc(var(--qlr)*.904);top:calc(var(--qlr)*.061);width:calc(var(--qlr)*.166);height:calc(var(--qlr)*.166);background:url(../img/r-mark-gold.png) center/contain no-repeat}
 
 /* intro (generated) */
 html.qi-lock,html.qi-lock body{overflow:hidden}
