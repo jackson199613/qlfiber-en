@@ -15,7 +15,7 @@
 - Filter Elements & Precision Machined Parts: Hydraulic Filter Elements, Dust Collector Filter Elements, Air Compressor Filter Elements, Industrial Fluid Filter Elements, Filter Cores & Metal Components — https://qlfiber-en.netlify.app/p-element.html
 - Sintered Metal Fiber Felt: Sintered Metal Fiber Felt, Composite Mesh Damping Felt, Special-Material Sintered Felt — https://qlfiber-en.netlify.app/p-felt.html
 - Metal Fiber & Yarn: QL Metal Fiber, QL Metal Fiber Thread, QL Metal Fiber Yarn, QL Insulated Metal Fiber Wire, QL Woven Metal Fiber Tape, QL Woven Metal Fiber Fabric — https://qlfiber-en.netlify.app/p-yarn.html
-- High-Temperature Metal Fiber Products: High-Temperature Metal Fiber Rope, High-Temperature Metal Fiber Felt, High-Temperature Metal Fiber Elastic Sleeving, High-Temperature Metal Fiber Braided Sleeving — https://qlfiber-en.netlify.app/p-fabric.html
+- High-Temperature Metal Fiber Products: High-Temperature Metal Fiber Rope, High-Temperature Metal Fiber Elastic Sleeving, High-Temperature Metal Fiber Braided Sleeving — https://qlfiber-en.netlify.app/p-fabric.html
 
 ## Applications
 - Filtration & Separation — https://qlfiber-en.netlify.app/a-filtration.html

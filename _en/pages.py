@@ -81,7 +81,7 @@ def home():
     lcards = ''
     for n, l in enumerate(LINES, 1):
         chips = ''.join(f'<a href="{l["file"]}#{p["id"]}">{esc(p["name"].replace("QL ", ""))}</a>' for p in l['products'])
-        lcards += f'''<article class="lcard rv"><a class="im" href="{l['file']}"><img src="{l['products'][0]['img'] if l['key'] != 'yarn' else 'img/pc-yarn-thread.webp'}" alt="{esc(l['name'])}" loading="lazy"></a>
+        lcards += f'''<article class="lcard rv"><a class="im" href="{l['file']}"><img src="{l['products'][0]['img'] if l['key'] != 'yarn' else 'img/pc-yarn-thread-v14.webp'}" alt="{esc(l['name'])}" loading="lazy"></a>
 <div class="bd"><span class="n">{n:02d} · {len(l['products'])} PRODUCTS</span><h3><a href="{l['file']}">{esc(l['name'])}</a></h3><p>{esc(l['desc'])}</p>
 <div class="chips">{chips}</div><a class="lnk" href="{l['file']}">View the range{ARW}</a></div></article>'''
     tiles = ''
@@ -103,12 +103,12 @@ def home():
     <p class="eyebrow">Metal fiber manufacturer · since 2002</p>
     <h1>Metal fiber that holds up where <mark>heat, corrosion</mark> and fine filtration meet</h1>
     <p class="lead">From micron-scale stainless steel fiber to yarn, high-temperature textiles, sintered filter media, filter elements and filtration systems — made in our own plants in Longyan, China.</p>
-    <ul class="ticks"><li>{ico('check')}Five product lines, 22 products, one supplier</li><li>{ico('check')}Made to your drawing and operating conditions</li><li>{ico('check')}Samples and lab testing before you commit</li></ul>
+    <ul class="ticks"><li>{ico('check')}Five product lines, 20 products, one supplier</li><li>{ico('check')}Made to your drawing and operating conditions</li><li>{ico('check')}Samples and lab testing before you commit</li></ul>
     <div class="hero-act"><a class="btn btn-y" href="contact.html#rfq">Get a Quote{ARW}</a><a class="btn btn-o" href="products.html">Browse products</a></div>
   </div>
   <div class="hero-pic">
     <div class="main"><img src="img/mfg-loom-01.webp" alt="Metal fiber web on QL production equipment" fetchpriority="high"></div>
-    <div class="float f1"><img src="img/pc-media-felt.webp" alt=""><div><b>2 μm</b><span>finest fiber in volume production</span></div></div>
+    <div class="float f1"><img src="img/pc-media-felt-v14.webp" alt=""><div><b>2 μm</b><span>finest fiber in volume production</span></div></div>
     <div class="float f2"><img src="img/pc-purify-trough.webp" alt=""><div><b>600 m³/h</b><span>oil recovery per system</span></div></div>
   </div>
 </div></section>
@@ -202,7 +202,7 @@ def products():
                 'metal fiber and yarn, and high-temperature metal fiber products. Request a quote or a sample online.',
                 'products.html', og_img='img/yarn-real-set.webp',
                 schema=[crumbs_ld([('Products', None)]), {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": items}]) + header('products.html') + phero(
-        'Products', 'Five product lines, <mark>22 products</mark>',
+        'Products', 'Five product lines, <mark>20 products</mark>',
         'Every product starts as metal fiber drawn in our own plant. Filter by product line below, or tell us your operating conditions and we will recommend the right product.',
         [('Products', None)], img='img/yarn-real-set.webp',
         actions=[('Get a Quote', 'contact.html#rfq', 'btn-y'), ('Request a sample', 'sample.html', 'btn-o')]) + f'''
