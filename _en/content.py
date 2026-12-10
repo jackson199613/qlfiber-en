@@ -9,7 +9,7 @@ content, no naming of Chinese customers, no absolute claims ("No.1", "leading") 
 # ---------- industries (product lists come from the Chinese site; see data.INDUSTRIES) ----------
 IND_COPY = {
     'a-filtration.html': dict(
-        tile='en-filtration', hero='img/fts-scene-01.webp',
+        tile='en-filtration', hero='img/e16-filtration.webp',
         tag='High temperature, high viscosity, aggressive media — where filter paper and cloth give up.',
         short='Polymer melt and viscose filtration, process fluids, hot gas and oil removal from extraction liquors.',
         challenge=('In polymer melt and viscose filtration, filter paper and cloth cannot take the heat and pressure, '
@@ -27,7 +27,7 @@ IND_COPY = {
         stats=[('316L', 'standard media material'), ('20+', 'oil recovery system customers')],
         proof='Oil recovery systems are in service at leading nickel-cobalt hydrometallurgy producers in China.'),
     'a-textile.html': dict(
-        tile='en-textiles', hero='img/yarn-wearable.webp',
+        tile='en-textiles', hero='img/e16-textile.webp',
         tag='Weave the metal into the garment.',
         short='Heating and signal elements for smart garments — soft, sewable and washable.',
         challenge=('Heating and signal elements in smart garments have to be soft, washable and survive constant flexing. '
@@ -43,7 +43,7 @@ IND_COPY = {
               'Signal and conductive routing in smart clothing', 'Wash-resistant RFID care labels'],
         stats=[('2 μm', 'finest fiber diameter'), ('316L', 'standard material')]),
     'a-glass.html': dict(
-        tile='en-glass', hero='img/yarn-glassbelt.webp',
+        tile='en-glass', hero='img/e16-glass.webp',
         tag='Every contact in the tempering furnace has to leave the glass unmarked.',
         short='Roller sleeves, rack protection, cushioning and mould covers for tempering and bending lines.',
         challenge=('Ceramic rollers in tempering furnaces, chemical-tempering racks, suction cups and bending moulds all '
@@ -84,7 +84,7 @@ IND_COPY = {
         uses=['Gas diffusion layers for water electrolysis equipment', 'Current collectors for flow batteries'],
         stats=[]),
     'a-emi.html': dict(
-        tile='ind-emi-12', hero='img/ind-emi-12.webp',
+        tile='ind-emi-12', hero='img/e16-emi.webp',
         tag="Shielding that doesn't wash out.",
         short='Anti-static workwear, shielding fabric and curtains, grounding and static discharge.',
         challenge=('Coated conductive fabrics lose shielding performance after repeated washing, and static building up '
@@ -98,7 +98,7 @@ IND_COPY = {
               'Communication cable shielding', 'Static discharge and equipment grounding'],
         stats=[('99%+', 'typical shielding'), ('2 μm', 'finest fiber'), ('316L', 'standard material')]),
     'a-other.html': dict(
-        tile='other-network', hero='img/media-01.webp',
+        tile='other-network', hero='img/e16-other.webp',
         tag="Your industry isn't listed? It could be the next one.",
         short='Metal fiber is a platform material. Bring your conditions and we will develop the application with you.',
         challenge=('Metal fiber is both a metal and a fiber: it conducts, withstands heat and corrosion, can be made '

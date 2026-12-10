@@ -41,8 +41,8 @@ KW_EN = {
     "thermo": ["Heat resistant", "Corrosion resistant", "Wear resistant", "Anti-static", "Soft, no shedding", "Glass tempering"],
 }
 # 2026.12.07 CN 12.0 item 7: AI renders replaced by real photos from the client materials
-LINE_IMG = {"purify": "img/fts-scene-01.webp", "machining": "img/art-pleat-12.webp", "media": "img/media-05.webp",
-            "yarn": "img/yarn-real-set.webp", "thermo": "img/yarn-glassbelt.webp"}
+LINE_IMG = {"purify": "img/e16-equipment.webp", "machining": "img/art-pleat-12.webp", "media": "img/media-05.webp",
+            "yarn": "img/e16-yarn.webp", "thermo": "img/e16-fabric.webp"}
 LINE_FAQ = {"purify": "Oil recovery & filtration systems", "machining": "Filter media & elements", "media": "Filter media & elements",
             "yarn": "Fiber, yarn & textiles", "thermo": "Fiber, yarn & textiles"}
 FAQD = dict(C.FAQ)
@@ -204,7 +204,7 @@ def products():
                 schema=[crumbs_ld([('Products', None)]), {"@context": "https://schema.org", "@type": "ItemList", "itemListElement": items}]) + header('products.html') + phero(
         'Products', 'Five product lines, <mark>20 products</mark>',
         'Every product starts as metal fiber drawn in our own plant. Filter by product line below, or tell us your operating conditions and we will recommend the right product.',
-        [('Products', None)], img='img/yarn-real-set.webp',
+        [('Products', None)], img='img/e16-products.webp',
         actions=[('Get a Quote', 'contact.html#rfq', 'btn-y'), ('Request a sample', 'sample.html', 'btn-o')]) + f'''
 <section class="sec"><div class="wrap">
   <div class="tabs" data-filter="#plist" role="toolbar" aria-label="Filter by product line">{tabs}</div>
@@ -341,7 +341,7 @@ def other_page(i, c):
                 "Metal fiber conducts, withstands heat and corrosion, can be made porous and can be spun and woven. Your industry isn't listed? Bring your conditions and develop the application with QL.",
                 i['file'], og_img='img/other-network.webp', schema=[crumbs_ld([('Applications', 'applications.html'), ('Other Applications', None)])]) + header(i['file']) + phero(
         'Other applications · co-development', "Your industry isn't listed? <mark>It could be the next one.</mark>", esc(c['challenge']),
-        [('Applications', 'applications.html'), ('Other Applications', None)], img='img/media-01.webp',
+        [('Applications', 'applications.html'), ('Other Applications', None)], img='img/e16-other.webp',
         actions=[('Tell us your idea', 'contact.html#rfq', 'btn-y')]) + f'''
 <section class="sec"><div class="wrap">
   {sh('Why metal fiber', 'One fiber, the properties of metal and textile', 'Combine these properties and the possible uses go far beyond the industries we list.')}

@@ -170,7 +170,7 @@ def rd():
                 'rd.html', og_img='img/lab-wide-02.webp', schema=[crumbs_ld([('Capabilities', None), ('R&D Center', None)])]) + header('rd.html') + phero(
         'Capabilities · R&amp;D', 'Finer, more uniform, <mark>more durable</mark> fiber',
         'Through the QL New Materials Innovation Institute we work across the whole chain — from fiber and sintering to filter components and filtration equipment.',
-        [('Capabilities', None), ('R&amp;D Center', None)], img='img/lab-wide-02.webp',
+        [('Capabilities', None), ('R&amp;D Center', None)], img='img/e16-rd.webp',
         stats=[('3', 'Provincial R&D platforms'), ('12%+', 'R&D spend as share of revenue'), ('62', 'Granted patents')]) + tabsec(CAPS, 'rd.html') + f'''
 <section class="sec"><div class="wrap split">
   <div class="sp-t rv"><p class="eyebrow">QL New Materials Innovation Institute</p><h2>R&amp;D that starts on the shop floor</h2>
@@ -227,7 +227,7 @@ def patents():
                 'patents.html', og_img='img/about-showroom.webp', schema=[crumbs_ld([('Capabilities', None), ('Patents & Standards', None)])]) + header('patents.html') + phero(
         'Capabilities · Patents &amp; standards', '62 patents, <mark>6 standards</mark>',
         'As a member of the national committee on particle characterization, sorting and sieves, QL not only makes products — it helps define how the industry measures them.',
-        [('Capabilities', None), ('Patents &amp; Standards', None)], img='img/about-showroom.webp',
+        [('Capabilities', None), ('Patents &amp; Standards', None)], img='img/e16-patents.webp',
         stats=[('62', 'Patents granted by CNIPA'), ('5', 'National standards co-drafted'), ('1', 'Industry standard co-drafted')]) + tabsec(CAPS, 'patents.html') + f'''
 <section class="sec"><div class="wrap">
   {sh('Standards', 'Standards we co-drafted')}{standards_table()}
@@ -433,7 +433,7 @@ def sample():
                 'sample.html', schema=[crumbs_ld([('Request a Sample', None)])]) + header('sample.html') + phero(
         'Samples', 'Test it on <mark>your own line</mark> first',
         'Free small samples of standard stock items (freight collect), usually shipped within 1–3 days. For complex applications we can send technical staff to test on site.',
-        [('Request a Sample', None)], img='img/media-03.webp') + f'''
+        [('Request a Sample', None)], img='img/media-01.webp') + f'''
 <section class="sec"><div class="wrap rfq-g">
   <div class="rfq-t">
     <p class="eyebrow">Sample policy</p><h2>How samples work</h2>
