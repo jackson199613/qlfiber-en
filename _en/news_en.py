@@ -79,7 +79,7 @@ NEWS = [
          gal=[('img/news/news11-1.webp', 'Published list of recognized equipment')],
          body=['After review, expert assessment and public notice by the Fujian Provincial Department of Industry and Information Technology, QL’s FTS-CL600 metal coalescing oil removal unit has been recognized as provincial first-of-its-kind (“first set”) major technical equipment.',
                'Combining several of QL’s patented technologies, the unit offers high capacity, high coalescing efficiency, strong fouling resistance, low energy use and easy operation and maintenance. It helps plants treat oily wastewater, recover resources and meet discharge standards, and is used in petrochemicals, new-energy hydrometallurgy, fine chemicals and marine engineering.']),
-    dict(slug='news-14', date='2026-03-04', cat='Company', img='img/news/news12-0.webp',
+    dict(slug='news-14', date='2026-03-04', cat='Company', img='img/news/news12-red.webp',
          title='QL named a candidate National IP Demonstration Enterprise',
          sum='The China National Intellectual Property Administration has selected QL as a 2025–2027 candidate National IP Demonstration Enterprise.',
          gal=[],
