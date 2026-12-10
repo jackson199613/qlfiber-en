@@ -86,7 +86,7 @@ NEWS = [
          body=['The China National Intellectual Property Administration has published its 2025–2027 list of candidate National IP Demonstration Enterprises, and QL is on it. The programme recognizes companies with strong results in creating, using, protecting and managing intellectual property.',
                'IP is built into QL’s R&D, product development and market work, from identifying customer needs through patenting to production. Through the QL New Materials Innovation Institute the company works in five areas: filter media and filters, fluid purification, electric heating materials, porous materials and special textiles.',
                'QL holds 62 granted patents and has co-drafted five national standards and one industry standard.']),
-    dict(slug='news-16', date='2025-10-27', cat='Company', img='img/news/news14-0.webp',
+    dict(slug='news-16', date='2025-10-27', cat='Company', img='img/news/news14-hall.webp',
          title='QL listed as a national specialized and sophisticated “Little Giant” enterprise',
          sum='The Ministry of Industry and Information Technology has included QL in its seventh batch of national “Little Giant” enterprises.',
          gal=[('img/news/news14-1.webp', 'QL showroom')],

@@ -228,7 +228,7 @@ def sh(eyebrow, title, text='', cls='', link=None):
     return f'<div class="sh {cls}"><div><p class="eyebrow">{eyebrow}</p><h2>{title}</h2>{f"<p>{text}</p>" if text else ""}</div>{lk}</div>'
 
 
-def pcard(line, p, label=None, actions=True, line_tag=True):
+def pcard(line, p, label=None, actions=True, line_tag=True, intro=None, img=None):
     name = label or p['name']
     q = H.escape(name, quote=True)
     act = ''
@@ -237,8 +237,8 @@ def pcard(line, p, label=None, actions=True, line_tag=True):
                f'<a class="btn btn-o xs" href="sample.html?product={q}">Sample</a></div>')
     tag = f'<a class="pc-line" href="{line["file"]}">{esc(line["name"])}</a>' if line_tag else ''
     return f'''<article class="pcard rv" id="{p['id']}" data-line="{line['key']}">
-  <div class="pc-im"><img src="{p['img']}" alt="{esc(name)}" loading="lazy"></div>
-  <div class="pc-bd">{tag}<h3>{esc(name)}</h3><p>{esc(p['intro'])}</p>{act}</div>
+  <div class="pc-im"><img src="{img or p['img']}" alt="{esc(name)}" loading="lazy"></div>
+  <div class="pc-bd">{tag}<h3>{esc(name)}</h3><p>{esc(intro or p['intro'])}</p>{act}</div>
 </article>'''
 
 

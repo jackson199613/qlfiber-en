@@ -305,7 +305,7 @@ def industry_page(i):
     cards = ''
     for k, pid, label in i['prods']:
         l, p = PBY[(k, pid)]
-        cards += pcard(l, p, label=label)
+        cards += pcard(l, p, label=label, **i['over'].get((k, pid), {}))
     stats = [(v, k) for v, k in c['stats']]
     others = ''.join(f'<a href="{o["file"]}">{esc(o["name"])}</a>' for o in INDUSTRIES if o is not i)
     uses = ''.join(f'<li>{ico("check")}{esc(u)}</li>' for u in c['uses'])

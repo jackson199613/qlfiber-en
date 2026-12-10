@@ -63,6 +63,7 @@ for i in _load_industries():
     INDUSTRIES.append(dict(
         file=i['f'], zh=i['zh'], name=t(i['zh']), en_upper=i['en'],
         prods=[(k[0], k[1], t(k[2]) if len(k) > 2 else None) for k in i['prods']],
+        over={(k[0], k[1]): dict(intro=t(k[3]) if len(k) > 3 else None, img=k[4] if len(k) > 4 else None) for k in i['prods']},
         img=i['img'], hero=i.get('hero') or i['img']))
 IBY = {i['file']: i for i in INDUSTRIES}
 
