@@ -39,7 +39,7 @@ def about():
     <p>Today we offer filtration and separation equipment, filter elements and machined parts, sintered metal fiber felt, metal fiber and yarn, and high-temperature metal fiber products, combining conductivity, heat and corrosion resistance, porosity, flexibility and vibration damping.</p>
     <p>Our work is organised around five areas: filter media and filters, fluid purification, electric heating materials, porous materials and special textiles.</p>
   </div>
-  <div class="sp-im mosaic rv"><img src="img/about-showroom.webp" alt="Institute showroom" loading="lazy"><img src="img/about-hall.webp" alt="Institute lobby" loading="lazy"><img src="img/team-yarn2026.webp" alt="QL team" loading="lazy"></div>
+  <div class="sp-im mosaic rv"><img src="img/about-showroom.webp" alt="Institute showroom" loading="lazy"><img src="img/about-hall-v3.webp" alt="Institute lobby" loading="lazy"><img src="img/team-yarn2026.webp" alt="QL team" loading="lazy"></div>
 </div></section>
 <section class="sec gray"><div class="wrap">
   {sh('How we are organised', 'Five manufacturing and research platforms', 'The QL New Materials Innovation Institute brings five complementary platforms together, so new processes move from the lab to volume production quickly.')}

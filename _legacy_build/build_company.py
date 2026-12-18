@@ -68,7 +68,7 @@ html = head(f"Company Profile — {COMPANY}",
   <!-- 2026-12-03 client 9.01 item 2: company profile shows the company, not the workshop and warehouse -->
   <div class="sec-h"><div class="eyebrow rv">The company</div>
     <h2 class="h-lg rv d1" style="margin-top:14px">Who you will be working with</h2></div>
-  {gal([("img/about-hall.webp","Lobby, QL New Materials Innovation Institute"),("img/about-showroom.webp","Showroom, QL New Materials Innovation Institute"),
+  {gal([("img/about-hall-v3.webp","Lobby, QL New Materials Innovation Institute"),("img/about-showroom.webp","Showroom, QL New Materials Innovation Institute"),
         ("img/team-cadre2024.webp","The team, 2024")]).replace('class="gal rv"','class="gal c3 rv"')}
 </div></section>
 
