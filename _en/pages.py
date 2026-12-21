@@ -63,7 +63,7 @@ def film(poster='img/film-poster-2026.webp'):
 
 
 # ------------------------------------------------------------------ HOME
-INTRO = '''<div id="qlintro" aria-hidden="true" style="display:none">
+INTRO_REMOVED_20261221 = '''<div id="qlintro" aria-hidden="true" style="display:none">
   <canvas></canvas>
   <div class="qi-step"><b>01</b><em>Drawing</em><span>One metal wire, drawn into micron-scale fiber</span></div>
   <div class="qi-name"><span class="qi-mark"><img src="img/logo-mark.png" alt=""></span>
@@ -75,6 +75,8 @@ INTRO = '''<div id="qlintro" aria-hidden="true" style="display:none">
 </div>
 <script src="assets/intro.js"></script>
 '''
+# 2026.12.21 客户要求：去掉首页开场动画
+INTRO = ''
 
 
 def home():
