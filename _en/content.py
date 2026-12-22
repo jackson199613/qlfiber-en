@@ -15,9 +15,8 @@ IND_COPY = {
         challenge=('In polymer melt and viscose filtration, filter paper and cloth cannot take the heat and pressure, '
                    'and wire mesh clogs and breaks. In solvent-extraction circuits, micron-size emulsified oil carries '
                    'over and fouls the resin and membranes downstream.'),
-        approach=('QL builds filter elements, leaf discs and complete filters on its own sintered metal fiber felt and '
-                  'sintered mesh, and adds physical oil pre-removal with the QL Fiber Oil Recovery System — '
-                  'a complete "oil removal + fine filtration" chain from one supplier.'),
+        approach=("Built around core components that use our sintered metal fiber felt and sintered mesh as the filter media, combined with other separation methods and QL's years of filtration engineering experience, we deliver complete engineering solutions for solid-liquid separation, oil recovery and gas dust removal."),
+             approach_h="We don't just supply equipment. We solve filtration problems.",
         benefits=['All-metal media that withstand heat, pressure and corrosive media',
                   'Gradient pore structure: high dirt-holding capacity and a slow pressure rise',
                   'Cleanable and regenerable — fewer change-outs, lower cost per operating hour',

@@ -322,7 +322,7 @@ def industry_page(i):
         stats=stats or None) + f'''
 <section class="sec"><div class="wrap"><div class="cols2">
   <div class="box rv"><span class="num-l">THE CHALLENGE</span><h3>What goes wrong today</h3><p>{esc(c['challenge'])}</p></div>
-  <div class="box y rv"><span class="num-l">OUR APPROACH</span><h3>How QL solves it</h3><p>{esc(c['approach'])}</p></div>
+  <div class="box y rv"><span class="num-l">OUR APPROACH</span><h3>{esc(c.get('approach_h', 'How QL solves it'))}</h3><p>{esc(c['approach'])}</p></div>
 </div>
 {f'<div class="cols2 mt-l"><div class="rv"><h2 style="font-size:26px;margin-bottom:16px">Why it works</h2><ul class="ticks">{bens}</ul></div><div class="rv"><h2 style="font-size:26px;margin-bottom:16px">Typical uses</h2><ul class="ticks">{uses}</ul>{proof}</div></div>' if bens else ''}
 </div></section>
