@@ -140,10 +140,6 @@ def quality():
     <div class="box rv"><span class="num-l">03 · FINISHED PRODUCT · FQC</span><h3>Finished-product inspection</h3><p>Each model tested for rating, bubble point, air permeability, thickness and appearance; components pressure- and seal-tested.</p></div>
     <div class="box rv"><span class="num-l">04 · OUTGOING · OQC</span><h3>Outgoing inspection</h3><p>The last check before dispatch: order, quantity, packaging, labels, model, batch, shipping documents and transport protection are verified.</p></div>
   </div>
-  <div class="cols2 mt-l">
-    <div class="rv"><h2 style="font-size:26px;margin-bottom:16px">What we can report</h2><div class="chips">{''.join(f'<span>{t}</span>' for t in tests)}</div></div>
-    <div class="box y rv"><h3>Batch traceability</h3><p>Every batch has its own number, with process parameters, inspection data and the release report matched one to one — so if something happens on your line, the cause can be traced quickly.</p></div>
-  </div>
 </div></section>
 <section class="sec gray"><div class="wrap">
   {sh('Certificates', 'Management system certification', 'Scope: design, production and after-sales service of metal fiber and metal wire, high-temperature metal membrane filter media, multi-layer sintered metal mesh and metal filter components (filter elements, filters).')}
