@@ -499,6 +499,9 @@ p{color:var(--graphite)}
 @media(max-width:640px){.brand img.lmr{width:40px;height:40px}}
 #qlintro .qi-mark::after{content:"";position:absolute;left:calc(var(--qlr)*.904);top:calc(var(--qlr)*.061);width:calc(var(--qlr)*.166);height:calc(var(--qlr)*.166);background:url(../img/r-mark-gold.png) center/contain no-repeat}
 
+/* 2026.12.22 footer slogan */
+.ft .ft-b p.ft-slogan{font-weight:700;font-size:16px;letter-spacing:.04em;margin:14px 0 2px;color:inherit;opacity:1}
+
 /* intro (generated) */
 html.qi-lock,html.qi-lock body{overflow:hidden}
 #qlintro{position:fixed;inset:0;z-index:9999;background:radial-gradient(120vw 90vh at 50% 50%,#2a2316 0%,#14120e 45%,#0b0a08 100%);overflow:hidden;cursor:pointer;

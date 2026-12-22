@@ -127,7 +127,7 @@ HISTORY = [
     ('2021', 'National High-Tech Enterprise', 'Recognized as a National High-Tech Enterprise, with a provincial enterprise technology center and a new-type R&D institution strengthening the R&D system.'),
     ('2023', 'Provincial "specialized and sophisticated" SME', "Selected in Fujian Province's first batch of specialized and sophisticated SMEs."),
     ('2025', 'National "Little Giant" enterprise', 'Listed by the Ministry of Industry and Information Technology in the seventh batch of national specialized and sophisticated "Little Giant" enterprises.'),
-    ('2026', 'New fields and new capital', 'Business scope extended to energy storage and advanced metal materials; a private placement raises registered capital to RMB 42.75 million. The FTS-CL600 oil removal unit is recognized as provincial first-of-its-kind major technical equipment.'),
+    ('2026', 'New fields and first funding round', 'Business scope extended to energy storage and advanced metal materials; a private placement raises registered capital to RMB 42.75 million, giving QL new capital for the next stage of smart manufacturing. The FTS-CL600 oil removal unit is recognized as provincial first-of-its-kind major technical equipment.'),
 ]
 
 PLATFORMS = [('Composite metal wire drawing', 'Our core composite drawing process produces metal fiber from 2 to 100 μm in 316L, 304, FeCrAl, nickel, titanium, copper and other materials.'),

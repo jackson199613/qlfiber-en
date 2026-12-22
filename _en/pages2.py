@@ -26,18 +26,18 @@ def about():
     html = head('About QL Metal Fiber | Fujian QL Metal Fiber Co., Ltd. — Metal Fiber Manufacturer since 2002',
                 'Fujian QL Metal Fiber Co., Ltd. was founded in 2002 in Longyan, China, and is listed on NEEQ (872336). '
                 'A national "Little Giant" and High-Tech Enterprise making metal fiber, yarn, textiles, sintered felt, filter elements and filtration systems.',
-                'about.html', og_img='img/about-aerial.webp', schema=[crumbs_ld([('Company', None), ('About QL', None)])]) + header('about.html') + phero(
+                'about.html', og_img='img/about-aerial-v4.webp', schema=[crumbs_ld([('Company', None), ('About QL', None)])]) + header('about.html') + phero(
         'Company', 'A metal fiber company that makes the <mark>whole chain</mark>',
         'Founded in 2002 in Longyan, Fujian, and listed on NEEQ since 2017, QL develops and manufactures functional metal fiber and the products made from it — from the fiber itself to the filtration systems built around it.',
-        [('Company', None), ('About QL', None)], img='img/about-aerial.webp',
+        [('Company', None), ('About QL', None)], img='img/about-aerial-v4.webp',
         stats=[('2002', 'Founded'), ('872336', 'NEEQ stock code'), ('200+', 'Employees'), ('62', 'Granted patents')]) + tabsec(COMPANY, 'about.html') + f'''
 <section class="sec"><div class="wrap split">
   <div class="sp-t rv">
     <p class="eyebrow">Who we are</p>
     <h2>R&amp;D, manufacturing, sales and technical service under one roof</h2>
     <p>QL is a National High-Tech Enterprise and a national specialized and sophisticated “Little Giant” enterprise. Our in-house composite drawing process turns metal into fiber fine and flexible enough to be spun, woven and sintered — bridging the metal and textile industries.</p>
-    <p>Today we offer filtration and separation equipment, filter elements and machined parts, sintered metal fiber felt, metal fiber and yarn, and high-temperature metal fiber products, combining conductivity, heat and corrosion resistance, porosity, flexibility and vibration damping.</p>
-    <p>Our work is organised around five areas: filter media and filters, fluid purification, electric heating materials, porous materials and special textiles.</p>
+    <p>Today we offer filtration and separation equipment, filter elements and machined parts, sintered metal fiber felt, metal fiber and yarn, and high-temperature metal fiber products, combining conductivity, high-temperature resistance, flexibility, cut resistance, shielding, vibration damping, high porosity, pressure resistance and corrosion resistance. They are widely used in smart wearables, petrochemicals, hydrometallurgy, new-energy batteries, chemical fiber, hydrogen energy, burners, environmental protection and food processing.</p>
+    <p>Our work is organised around six areas: filtration and separation, functional textiles and smart wearables, glass manufacturing, porous media for burners, water electrolysis hydrogen and flow battery current collectors, and EMI shielding and anti-static.</p>
   </div>
   <div class="sp-im mosaic rv"><img src="img/about-showroom.webp" alt="Institute showroom" loading="lazy"><img src="img/about-hall-v3.webp" alt="Institute lobby" loading="lazy"><img src="img/team-yarn2026.webp" alt="QL team" loading="lazy"></div>
 </div></section>
@@ -127,17 +127,18 @@ def quality():
     tests = ['Absolute filtration rating', 'Filtration efficiency', 'Porosity', 'Initial and mean bubble point pressure', 'Air permeability (200 Pa)',
              'Thickness', 'Areal density', 'Pressure and sealing tests (filter components)', 'Third-party reports such as RoHS by agreement']
     html = head('Quality & Certifications | ISO 9001, 14001, 45001 — QL Metal Fiber',
-                'Three inspection gates, batch traceability and a release report with every shipment. ISO 9001, ISO 14001 and ISO 45001 certified; national "Little Giant" and High-Tech Enterprise.',
+                'Four inspection gates, batch traceability and a release report with every shipment. ISO 9001, ISO 14001 and ISO 45001 certified; national "Little Giant" and High-Tech Enterprise.',
                 'quality.html', og_img='img/cert-iso9001.webp', schema=[crumbs_ld([('Capabilities', None), ('Quality & Certifications', None)])]) + header('quality.html') + phero(
         'Capabilities · Quality', 'Quality that shows on <mark>your production line</mark>',
         'Incoming inspection, process control and final inspection under an ISO 9001 system, running alongside ISO 14001 and ISO 45001.',
         [('Capabilities', None), ('Quality &amp; Certifications', None)], img='img/mfg-qc-office.webp') + tabsec(CAPS, 'quality.html') + f'''
 <section class="sec"><div class="wrap">
-  {sh('Inspection', 'Three inspection gates')}
-  <div class="cols3">
-    <div class="box rv"><span class="num-l">01 · INCOMING</span><h3>Raw materials</h3><p>Sampled on arrival for grade, wire diameter, chemical composition and mechanical properties; alloy samples retained.</p></div>
-    <div class="box rv"><span class="num-l">02 · IN PROCESS</span><h3>Process control</h3><p>Control points at drawing, sliver forming, web laying, sintering, pleating and welding, with traceable process records.</p></div>
-    <div class="box rv"><span class="num-l">03 · FINAL</span><h3>Release inspection</h3><p>Each model tested for rating, bubble point, air permeability, thickness and appearance; components pressure- and seal-tested. A report ships with the goods.</p></div>
+  {sh('Inspection', 'Four inspection gates')}
+  <div class="cols4">
+    <div class="box rv"><span class="num-l">01 · INCOMING · IQC</span><h3>Raw materials</h3><p>Sampled on arrival for grade, wire diameter, chemical composition and mechanical properties; alloy samples retained.</p></div>
+    <div class="box rv"><span class="num-l">02 · IN PROCESS · IPQC/PQC</span><h3>Process control</h3><p>Control points at drawing, sliver forming, web laying, sintering, pleating and welding, with traceable process records.</p></div>
+    <div class="box rv"><span class="num-l">03 · FINISHED PRODUCT · FQC</span><h3>Finished-product inspection</h3><p>Each model tested for rating, bubble point, air permeability, thickness and appearance; components pressure- and seal-tested.</p></div>
+    <div class="box rv"><span class="num-l">04 · OUTGOING · OQC</span><h3>Outgoing inspection</h3><p>The last check before dispatch: order, quantity, packaging, labels, model, batch, shipping documents and transport protection are verified.</p></div>
   </div>
   <div class="cols2 mt-l">
     <div class="rv"><h2 style="font-size:26px;margin-bottom:16px">What we can report</h2><div class="chips">{''.join(f'<span>{t}</span>' for t in tests)}</div></div>

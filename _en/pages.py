@@ -102,7 +102,7 @@ def home():
                 'index.html', og_img='img/mfg-loom-01.webp', schema=[faq_ld(faq_items)]) + INTRO + header('index.html') + f'''
 <section class="hero"><div class="wrap hero-g">
   <div>
-    <p class="eyebrow">Metal fiber manufacturer · since 2002</p>
+    <p class="eyebrow">QL Metal Fiber · Smart manufacturing for the future</p>
     <h1>Metal fiber that holds up where <mark>heat, corrosion</mark> and fine filtration meet</h1>
     <p class="lead">From micron-scale stainless steel fiber to yarn, high-temperature textiles, sintered filter media, filter elements and filtration systems — made in our own plants in Longyan, China.</p>
     <ul class="ticks"><li>{ico('check')}Five product lines, 20 products, one supplier</li><li>{ico('check')}Made to your drawing and operating conditions</li><li>{ico('check')}Samples and lab testing before you commit</li></ul>

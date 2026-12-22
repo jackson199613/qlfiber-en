@@ -17,7 +17,7 @@ TEL2 = '+86 597 2799968'
 TEL2_RAW = '+865972799968'
 ADDR = 'No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China'
 CO = 'Fujian QL Metal Fiber Co., Ltd.'
-VER = '20261208b'
+VER = '20261222a'
 
 # English page -> Chinese counterpart (for the language switch and hreflang)
 CN_MAP = {'index.html': 'index.html', 'about.html': 'about.html', 'history.html': 'history.html',
@@ -286,6 +286,7 @@ def footer():
   <div class="ft-g">
     <div class="ft-b">
       <a class="brand" href="index.html"><img class="lmr" src="img/logo-mark-r.png" alt="QL logo" width="46" height="46"><span><b>QL Metal Fiber</b><small>{CO}</small></span></a>
+      <p class="ft-slogan">QL Metal Fiber · Smart manufacturing for the future</p>
       <p>Metal fiber, yarn, high-temperature textiles, sintered filter media, filter elements and filtration systems — made in-house in Longyan, China, since 2002.</p>
       <ul class="ft-c"><li>{ico('mail')}<a href="mailto:{EMAIL}">{EMAIL}</a></li><li>{ico('phone')}<span><a href="tel:{TEL_RAW}">{TEL}</a><br><a href="tel:{TEL2_RAW}">{TEL2}</a></span></li><li>{ico('pin')}<span>{ADDR}</span></li></ul>
     </div>
