@@ -26,10 +26,10 @@ def about():
     html = head('About QL Metal Fiber | Fujian QL Metal Fiber Co., Ltd. — Metal Fiber Manufacturer since 2002',
                 'Fujian QL Metal Fiber Co., Ltd. was founded in 2002 in Longyan, China, and is listed on NEEQ (872336). '
                 'A national "Little Giant" and High-Tech Enterprise making metal fiber, yarn, textiles, sintered felt, filter elements and filtration systems.',
-                'about.html', og_img='img/about-aerial-v4.webp', schema=[crumbs_ld([('Company', None), ('About QL', None)])]) + header('about.html') + phero(
+                'about.html', og_img='img/about-aerial-v5.webp', schema=[crumbs_ld([('Company', None), ('About QL', None)])]) + header('about.html') + phero(
         'Company', 'A metal fiber company that makes the <mark>whole chain</mark>',
         'Founded in 2002 in Longyan, Fujian, and listed on NEEQ since 2017, QL develops and manufactures functional metal fiber and the products made from it — from the fiber itself to the filtration systems built around it.',
-        [('Company', None), ('About QL', None)], img='img/about-aerial-v4.webp',
+        [('Company', None), ('About QL', None)], img='img/about-aerial-v5.webp',
         stats=[('2002', 'Founded'), ('872336', 'NEEQ stock code'), ('200+', 'Employees'), ('62', 'Granted patents')]) + tabsec(COMPANY, 'about.html') + f'''
 <section class="sec"><div class="wrap split">
   <div class="sp-t rv">
