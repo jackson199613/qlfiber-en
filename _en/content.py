@@ -16,7 +16,7 @@ IND_COPY = {
                    'and wire mesh clogs and breaks. In solvent-extraction circuits, micron-size emulsified oil carries '
                    'over and fouls the resin and membranes downstream.'),
         approach=("Built around core components that use our sintered metal fiber felt and sintered mesh as the filter media, combined with other separation methods and QL's years of filtration engineering experience, we deliver complete engineering solutions for solid-liquid separation, oil recovery and gas dust removal."),
-             approach_h="We don't just supply equipment. We solve filtration problems.",
+             approach_h="More than equipment: we solve filtration problems",
         benefits=['All-metal media that withstand heat, pressure and corrosive media',
                   'Gradient pore structure: high dirt-holding capacity and a slow pressure rise',
                   'Cleanable and regenerable — fewer change-outs, lower cost per operating hour',
@@ -31,7 +31,7 @@ IND_COPY = {
         short='Heating and signal elements for smart garments — soft, sewable and washable.',
         challenge=('Heating and signal elements in smart garments have to be soft, washable and survive constant flexing. '
                    'Ordinary metal wire is too stiff, breaks with use and makes the garment uncomfortable.'),
-        approach_h="We don't just spin metal yarn. We make fabric conduct and heat.",
+        approach_h="More than yarn: fabric that conducts and heats",
         approach=('Metal fiber can be spun and woven like a textile fiber. QL turns it into conductive yarn, signal thread '
                   'and heating fabrics that stay breathable and anti-static. QL yarn is widely used in electrically heated '
                   'fabrics; heated garments made with it have been used at the Winter Olympics.'),
@@ -48,7 +48,7 @@ IND_COPY = {
         short='Roller sleeves, rack protection, cushioning and mould covers for tempering and bending lines.',
         challenge=('Ceramic rollers in tempering furnaces, chemical-tempering racks, suction cups and bending moulds all '
                    'run hot. Conventional coverings age and shed fibers, scratching the glass and pulling down yield.'),
-        approach_h="We don't just supply high-temperature sleeves. We help protect your glass surface quality.",
+        approach_h="More than sleeves: we protect glass surface quality",
         approach=('QL high-temperature metal fiber products — elastic sleeving, braided sleeving, tape and cloth, rope, '
                   'felt and thread, rated 350–1100 °C — cover ceramic rollers in physical tempering furnaces, protect '
                   'racks in chemical tempering, cushion suction cups and clamps, and cover mould frames and moulds for '
@@ -64,7 +64,7 @@ IND_COPY = {
         short='FeCrAl and 310S sintered felt as porous media and surface-combustion material.',
         challenge=('Metal fiber burners usually have a sintered or knitted surface and are used for baking, drying, '
                    'heating and exhaust control. They can provide a uniform radiant area of almost any length and width.'),
-        approach_h="We don't just supply a sheet of felt. We tailor porous combustion media to your burner.",
+        approach_h="More than felt: porous media tailored to your burner",
         approach=('QL supplies special-material sintered metal fiber felt in FeCrAl, 310S and other alloys as the porous '
                   'medium and surface-combustion material for gas burners, and can develop further solutions to your requirements.'),
         benefits=['Uniform, connected porosity across the whole radiant surface', 'Heat-resistant alloys: FeCrAl, 310S',
@@ -77,7 +77,7 @@ IND_COPY = {
         short='Nickel, titanium and copper sintered felt as porous, conductive layers.',
         challenge=('Electrolysers and flow batteries need a layer that is porous enough for gas and liquid to pass, '
                    'and conductive enough to carry current evenly.'),
-        approach_h="We don't just supply metal fiber felt. We tailor diffusion-layer and current-collector media.",
+        approach_h="More than felt: tailored current-collector media",
         approach=('Sintered metal fiber felt has uniform, connected pores and high porosity, together with the conductivity '
                   'of metal, so it works as a porous conductive material. QL supplies sintered felt in nickel, titanium, '
                   'copper and other special materials for gas diffusion layers in water electrolysis equipment and current '
@@ -92,7 +92,7 @@ IND_COPY = {
         short='Anti-static workwear, shielding fabric and curtains, grounding and static discharge.',
         challenge=('Coated conductive fabrics lose shielding performance after repeated washing, and static building up '
                    'on production lines and in warehouses is a fire risk.'),
-        approach_h="We don't just make conductive yarn. We deliver shielding that does not wash out.",
+        approach_h="More than yarn: shielding that does not wash out",
         approach=('With QL metal fiber the conductivity comes from the metal fiber itself, not from a coating, so blended '
                   'yarn can be hand- or machine-washed without losing shielding. Woven metal fiber tape handles static '
                   'discharge and grounding on equipment.'),
