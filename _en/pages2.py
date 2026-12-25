@@ -148,7 +148,7 @@ def quality():
 <section class="sec"><div class="wrap">{sh('Standards', 'Standards we helped write', link=('Patents & standards', 'patents.html'))}{standards_table()}</div></section>
 ''' + cta_band('Need documents for supplier approval?', 'Certificates, test reports and inspection records are available on request.', ('Request documents', 'downloads.html'), ('Contact', 'contact.html')) + footer()
     put('quality.html', html)
-    idx('quality.html', 'Quality & Certifications', 'ISO 9001, 14001, 45001; three inspection gates; batch traceability.', 'Capabilities')
+    idx('quality.html', 'Quality & Certifications', 'ISO 9001, 14001, 45001; four inspection gates; batch traceability.', 'Capabilities')
 
 
 def standards_table():

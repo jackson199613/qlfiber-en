@@ -140,7 +140,7 @@ def home():
     <div class="feat rv"><span class="ic">{ico('layers')}</span><h3>Fiber to finished product</h3><p>Drawing, spinning, weaving, sintering, pleating, machining and assembly in our own plants — consistent quality and lead times you can plan on.</p></div>
     <div class="feat rv"><span class="ic">{ico('ruler')}</span><h3>Made to your spec</h3><p>Filtration rating, temperature, medium, size and connections set to your drawing. Imported parts measured and replicated.</p></div>
     <div class="feat rv"><span class="ic">{ico('flask')}</span><h3>Tested before you buy</h3><p>Free stock samples, in-house SEM and filtration testing, and pilot equipment on site for complex liquids.</p></div>
-    <div class="feat rv"><span class="ic">{ico('shield')}</span><h3>Documented quality</h3><p>ISO 9001 system, three inspection gates and a release report with every batch, traceable to process data.</p></div>
+    <div class="feat rv"><span class="ic">{ico('shield')}</span><h3>Documented quality</h3><p>ISO 9001 system, four inspection gates and a release report with every batch, traceable to process data.</p></div>
   </div>
 </div></section>
 
