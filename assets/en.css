@@ -502,6 +502,13 @@ p{color:var(--graphite)}
 /* 2026.12.22 footer slogan */
 .ft .ft-b p.ft-slogan{font-weight:700;font-size:16px;letter-spacing:.04em;margin:14px 0 2px;color:inherit;opacity:1}
 
+/* 2026-12-28 product cards: whole name as a gold tag + short labelled segments (same as the Chinese site) */
+.pc-bd h3.pn{margin:2px 0 6px;line-height:1.7;font-size:18px}
+.pc-bd h3.pn .pnw{display:inline;padding:4px 12px 5px;border-radius:9px;background:var(--ygrad);color:var(--ink);font-weight:800;-webkit-box-decoration-break:clone;box-decoration-break:clone;box-shadow:0 8px 16px -10px rgba(255,180,0,.9)}
+.pc-bd h3.pn .pnw.lg{font-size:.9em}
+.pc-bd .sp{display:grid;gap:12px}
+.pc-bd .si b{display:block;margin:0 0 3px;padding-left:10px;border-left:3px solid var(--gold);font-size:14.5px;font-weight:800;line-height:1.4;color:var(--ink)}
+.pc-bd .si p{font-size:14.5px;line-height:1.65}
 /* intro (generated) */
 html.qi-lock,html.qi-lock body{overflow:hidden}
 #qlintro{position:fixed;inset:0;z-index:9999;background:radial-gradient(120vw 90vh at 50% 50%,#2a2316 0%,#14120e 45%,#0b0a08 100%);overflow:hidden;cursor:pointer;

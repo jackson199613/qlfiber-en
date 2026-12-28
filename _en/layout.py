@@ -7,6 +7,7 @@ buttons); the structure and navigation follow what overseas B2B buyers expect.
 import html as H
 import json
 from data import LINES, INDUSTRIES
+from spec import SPEC, SPEC_OV, ql_name
 
 SITE = 'https://qlfiber-en.netlify.app'
 CN_SITE = 'https://qianglun.netlify.app'
@@ -17,7 +18,7 @@ TEL2 = '+86 597 2799968'
 TEL2_RAW = '+865972799968'
 ADDR = 'No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China'
 CO = 'Fujian QL Metal Fiber Co., Ltd.'
-VER = '20261222a'
+VER = '20261228a'
 
 # English page -> Chinese counterpart (for the language switch and hreflang)
 CN_MAP = {'index.html': 'index.html', 'about.html': 'about.html', 'history.html': 'history.html',
@@ -228,6 +229,14 @@ def sh(eyebrow, title, text='', cls='', link=None):
     return f'<div class="sh {cls}"><div><p class="eyebrow">{eyebrow}</p><h2>{title}</h2>{f"<p>{text}</p>" if text else ""}</div>{lk}</div>'
 
 
+def spec_html(line, p, name, intro=None):
+    # 2026-12-28: short labelled segments instead of one paragraph (same as the Chinese site)
+    sp = SPEC_OV.get(name) or (None if intro else SPEC.get((line['key'], p['id'])))
+    if not sp:
+        return f"<p>{esc(intro or p['intro'])}</p>"
+    return '<div class="sp">' + ''.join(f'<div class="si"><b>{esc(t)}</b><p>{esc(x)}</p></div>' for t, x in sp) + '</div>'
+
+
 def pcard(line, p, label=None, actions=True, line_tag=True, intro=None, img=None):
     name = label or p['name']
     q = H.escape(name, quote=True)
@@ -238,7 +247,7 @@ def pcard(line, p, label=None, actions=True, line_tag=True, intro=None, img=None
     tag = f'<a class="pc-line" href="{line["file"]}">{esc(line["name"])}</a>' if line_tag else ''
     return f'''<article class="pcard rv" id="{p['id']}" data-line="{line['key']}">
   <div class="pc-im"><img src="{img or p['img']}" alt="{esc(name)}" loading="lazy"></div>
-  <div class="pc-bd">{tag}<h3>{esc(name)}</h3><p>{esc(intro or p['intro'])}</p>{act}</div>
+  <div class="pc-bd">{tag}<h3 class="pn"><span class="pnw{' lg' if len(ql_name(name)) > 34 else ''}">{esc(ql_name(name))}</span></h3>{spec_html(line, p, name, intro)}{act}</div>
 </article>'''
 
 
