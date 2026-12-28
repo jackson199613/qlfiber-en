@@ -48,7 +48,7 @@ IND_COPY = {
         short='Roller sleeves, rack protection, cushioning and mould covers for tempering and bending lines.',
         challenge=('Ceramic rollers in tempering furnaces, chemical-tempering racks, suction cups and bending moulds all '
                    'run hot. Conventional coverings age and shed fibers, scratching the glass and pulling down yield.'),
-        approach_h="More than sleeves: we protect glass surface quality",
+        approach_h="Unfazed by heat: protecting your glass along the whole line",
         approach=('QL high-temperature metal fiber products — elastic sleeving, braided sleeving, tape and cloth, rope, '
                   'felt and thread, rated 350–1100 °C — cover ceramic rollers in physical tempering furnaces, protect '
                   'racks in chemical tempering, cushion suction cups and clamps, and cover mould frames and moulds for '
