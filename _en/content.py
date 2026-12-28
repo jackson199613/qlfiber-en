@@ -31,7 +31,7 @@ IND_COPY = {
         short='Heating and signal elements for smart garments — soft, sewable and washable.',
         challenge=('Heating and signal elements in smart garments have to be soft, washable and survive constant flexing. '
                    'Ordinary metal wire is too stiff, breaks with use and makes the garment uncomfortable.'),
-        approach_h="More than yarn: fabric that conducts and heats",
+        approach_h="Pure metal thread you can wash",
         approach=('Metal fiber can be spun and woven like a textile fiber. QL turns it into conductive yarn, signal thread '
                   'and heating fabrics that stay breathable and anti-static. QL yarn is widely used in electrically heated '
                   'fabrics; heated garments made with it have been used at the Winter Olympics.'),
@@ -64,7 +64,7 @@ IND_COPY = {
         short='FeCrAl and 310S sintered felt as porous media and surface-combustion material.',
         challenge=('Metal fiber burners usually have a sintered or knitted surface and are used for baking, drying, '
                    'heating and exhaust control. They can provide a uniform radiant area of almost any length and width.'),
-        approach_h="More than felt: porous media tailored to your burner",
+        approach_h="High porosity, even resistance: a burner surface that glows evenly",
         approach=('QL supplies special-material sintered metal fiber felt in FeCrAl, 310S and other alloys as the porous '
                   'medium and surface-combustion material for gas burners, and can develop further solutions to your requirements.'),
         benefits=['Uniform, connected porosity across the whole radiant surface', 'Heat-resistant alloys: FeCrAl, 310S',
