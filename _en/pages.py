@@ -168,7 +168,7 @@ def home():
 
 <section class="sec gray"><div class="wrap">
   {sh('Quality & recognition', 'Certified systems, recognized technology', link=('Quality & certifications', 'quality.html'))}
-  <div class="certs">{''.join(f'<figure class="cert rv"><img src="{im}" alt="{t} certificate" loading="lazy"><figcaption><b>{t}</b><br><span>{d}</span></figcaption></figure>' for im, t, d in C.CERTS)}
+  <div class="certs c4">{''.join(f'<figure class="cert rv"><img src="{im}" alt="{t} certificate" loading="lazy"><figcaption><b>{t}</b><br><span>{d}</span></figcaption></figure>' for im, t, d in C.CERTS)}
   <div class="recog rv"><h3>Recognition</h3><ul>{''.join(f'<li>{esc(r)}</li>' for r in C.RECOGNITION[:6])}</ul></div></div>
 </div></section>
 

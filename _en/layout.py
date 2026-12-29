@@ -18,7 +18,7 @@ TEL2 = '+86 597 2799968'
 TEL2_RAW = '+865972799968'
 ADDR = 'No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China'
 CO = 'Fujian QL Metal Fiber Co., Ltd.'
-VER = '20261229a'
+VER = '20261229b'
 
 # English page -> Chinese counterpart (for the language switch and hreflang)
 CN_MAP = {'index.html': 'index.html', 'about.html': 'about.html', 'history.html': 'history.html',

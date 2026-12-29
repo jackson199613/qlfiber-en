@@ -141,7 +141,7 @@ PLATFORMS = [('Composite metal wire drawing', 'Our core composite drawing proces
              ('Precision machining', 'Machining, welding and assembly of filter cores, filter housings and complete equipment.')]
 
 RECOGNITION = ['National specialized and sophisticated "Little Giant" enterprise (2025)', 'National High-Tech Enterprise',
-               'Candidate National IP Demonstration Enterprise (2025–2027)', 'Fujian provincial new-type R&D institution',
+               'Candidate National IP Demonstration Enterprise (2025–2027)', 'German utility model No. 20 2025 107 460 for an oil flotation tank (DPMA, 2026)', 'Fujian provincial new-type R&D institution',
                'Provincial enterprise technology center and postdoctoral innovation practice base',
                'Member, National Technical Committee on Particle Characterization, Sorting and Sieves',
                'Member, National Technical Committee for Standardization of Separation Machinery',
@@ -156,7 +156,8 @@ STANDARDS = [('GB/T 20100—2016', 'Sintered stainless steel fiber felt', 'Natio
 
 CERTS = [('img/cert-iso9001.webp', 'ISO 9001', 'Quality management · No. 00224Q21982R1M · valid to 2027-04-11'),
          ('img/cert-iso14001-cn.webp', 'ISO 14001', 'Environmental management · No. 00224E31380R1M · valid to 2027-04-11'),
-         ('img/cert-iso45001-cn.webp', 'ISO 45001', 'Occupational health & safety · No. 00224S21241R1M · valid to 2027-04-11')]
+         ('img/cert-iso45001-cn.webp', 'ISO 45001', 'Occupational health & safety · No. 00224S21241R1M · valid to 2027-04-11'),
+         ('img/cert-de-utility-model.webp', 'German Utility Model', 'Oil flotation tank · No. 20 2025 107 460 · registered 2026-01-23 (DPMA)')]
 
 PARTNERS = ['Xiamen University', 'Tongji University', 'Xiamen University of Technology', 'Jimei University', 'Minjiang University',
             'Longyan University', 'Anhui University of Science and Technology', 'Guangdong-Hong Kong-Macao Greater Bay Area Huangpu Materials Research Institute',

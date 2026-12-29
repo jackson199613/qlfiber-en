@@ -143,7 +143,7 @@ def quality():
 </div></section>
 <section class="sec gray"><div class="wrap">
   {sh('Certificates', 'Management system certification', 'Scope: design, production and after-sales service of metal fiber and metal wire, high-temperature metal membrane filter media, multi-layer sintered metal mesh and metal filter components (filter elements, filters).')}
-  <div class="certs">{certs}<div class="recog rv"><h3>Recognition</h3><ul>{''.join(f'<li>{esc(r)}</li>' for r in C.RECOGNITION)}</ul></div></div>
+  <div class="certs c4">{certs}<div class="recog rv"><h3>Recognition</h3><ul>{''.join(f'<li>{esc(r)}</li>' for r in C.RECOGNITION)}</ul></div></div>
 </div></section>
 <section class="sec"><div class="wrap">{sh('Standards', 'Standards we helped write', link=('Patents & standards', 'patents.html'))}{standards_table()}</div></section>
 ''' + cta_band('Need documents for supplier approval?', 'Certificates, test reports and inspection records are available on request.', ('Request documents', 'downloads.html'), ('Contact', 'contact.html')) + footer()
@@ -227,6 +227,7 @@ def patents():
         [('Capabilities', None), ('Patents &amp; Standards', None)], img='img/e16-patents.webp',
         stats=[('62', 'Patents granted by CNIPA'), ('5', 'National standards co-drafted'), ('1', 'Industry standard co-drafted')]) + tabsec(CAPS, 'patents.html') + f'''
 <section class="sec"><div class="wrap">
+  <!-- 2026-12-29: the 'Registered in Germany' section (German utility model 20 2025 107 460) was added by hand in patents.html just above this section; keep it when rebuilding -->
   {sh('Standards', 'Standards we co-drafted')}{standards_table()}
   <p class="note mt-l">Chairman and chief engineer Huang Chaoqiang is among the principal drafters of all of the above. QL is a member of the 8th National Technical Committee for Standardization of Separation Machinery and the 6th National Technical Committee on Particle Characterization, Sorting and Sieves.</p>
 </div></section>

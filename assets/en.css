@@ -514,6 +514,15 @@ p{color:var(--graphite)}
 @media (max-width:1240px){.nl{padding:0 8px;font-size:14.5px}.nl::after{left:8px;right:8px}.brand small{display:none}.hd{gap:14px}}
 @media (max-width:1180px){.nl{padding:0 6px;font-size:14px}.nl::after{left:6px;right:6px}}
 @media (max-width:1100px){.nav,.quote{display:none}.burger{display:inline-flex}.hd{justify-content:space-between}}
+/* 2026-12-29 fourth certificate (German utility model): four tiles in a row, recognition list full width below */
+.certs.c4{grid-template-columns:repeat(4,1fr)}
+.certs.c4 .recog{grid-column:1/-1}
+.certs.c4 .recog ul{grid-template-columns:1fr 1fr;column-gap:34px}
+.ipde .kv{display:grid;gap:0;border-top:1px solid var(--line)}
+.ipde .kv>div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:11px 0;border-bottom:1px solid var(--line)}
+.ipde .kv dt{font-size:13.5px;color:var(--muted)}.ipde .kv dd{font-weight:600;font-size:15px}
+@media (max-width:1180px){.certs.c4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:700px){.certs.c4,.certs.c4 .recog ul{grid-template-columns:1fr}.ipde{grid-template-columns:1fr}}
 /* intro (generated) */
 html.qi-lock,html.qi-lock body{overflow:hidden}
 #qlintro{position:fixed;inset:0;z-index:9999;background:radial-gradient(120vw 90vh at 50% 50%,#2a2316 0%,#14120e 45%,#0b0a08 100%);overflow:hidden;cursor:pointer;
