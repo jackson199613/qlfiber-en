@@ -109,7 +109,7 @@ def home():
     <div class="hero-act"><a class="btn btn-y" href="contact.html#rfq">Get a Quote{ARW}</a><a class="btn btn-o" href="products.html">Browse products</a></div>
   </div>
   <div class="hero-pic">
-    <div class="main"><img src="img/mfg-loom-01.webp" alt="Metal fiber web on QL production equipment" fetchpriority="high"></div>
+    <div class="main"><img src="img/pc-yarn-thread-v14.webp" alt="QL metal fiber thread on cones" fetchpriority="high"></div>
     <div class="float f1"><img src="img/pc-media-felt-v14.webp" alt=""><div><b>2 μm</b><span>finest fiber in volume production</span></div></div>
     <div class="float f2"><img src="img/pc-purify-trough.webp" alt=""><div><b>600 m³/h</b><span>oil recovery per system</span></div></div>
   </div>
@@ -343,7 +343,7 @@ def other_page(i, c):
                 "Metal fiber conducts, withstands heat and corrosion, can be made porous and can be spun and woven. Your industry isn't listed? Bring your conditions and develop the application with QL.",
                 i['file'], og_img='img/other-network.webp', schema=[crumbs_ld([('Applications', 'applications.html'), ('Other Applications', None)])]) + header(i['file']) + phero(
         'Other applications · co-development', "Your industry isn't listed? <mark>It could be the next one.</mark>", esc(c['challenge']),
-        [('Applications', 'applications.html'), ('Other Applications', None)], img='img/e16-other.webp',
+        [('Applications', 'applications.html'), ('Other Applications', None)], img='img/e17-other.webp',
         actions=[('Tell us your idea', 'contact.html#rfq', 'btn-y')]) + f'''
 <section class="sec"><div class="wrap">
   {sh('Why metal fiber', 'One fiber, the properties of metal and textile', 'Combine these properties and the possible uses go far beyond the industries we list.')}

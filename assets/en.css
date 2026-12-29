@@ -509,6 +509,11 @@ p{color:var(--graphite)}
 .pc-bd .sp{display:grid;gap:12px}
 .pc-bd .si b{display:block;margin:0 0 3px;padding-left:10px;border-left:3px solid var(--gold);font-size:14.5px;font-weight:800;line-height:1.4;color:var(--ink)}
 .pc-bd .si p{font-size:14.5px;line-height:1.65}
+/* 2026-12-29 nav gained a Home link: tighten spacing so the header never overflows */
+.hd{gap:18px}.nl{padding:0 10px}.nl::after{left:10px;right:10px}.nv{gap:2px}
+@media (max-width:1240px){.nl{padding:0 8px;font-size:14.5px}.nl::after{left:8px;right:8px}.brand small{display:none}.hd{gap:14px}}
+@media (max-width:1180px){.nl{padding:0 6px;font-size:14px}.nl::after{left:6px;right:6px}}
+@media (max-width:1100px){.nav,.quote{display:none}.burger{display:inline-flex}.hd{justify-content:space-between}}
 /* intro (generated) */
 html.qi-lock,html.qi-lock body{overflow:hidden}
 #qlintro{position:fixed;inset:0;z-index:9999;background:radial-gradient(120vw 90vh at 50% 50%,#2a2316 0%,#14120e 45%,#0b0a08 100%);overflow:hidden;cursor:pointer;

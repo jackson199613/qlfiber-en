@@ -102,5 +102,5 @@ open(f'{EN}/llms.txt', 'w', encoding='utf8').write(f'''# Fujian QL Metal Fiber C
 - FAQ: {SITE}/faq.html
 - Contact / Request a quote: {SITE}/contact.html
 
-Chinese website: https://qianglun.netlify.app/
+Chinese website: https://www.qlfiber.com/
 ''')

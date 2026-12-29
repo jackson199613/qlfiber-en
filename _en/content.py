@@ -34,7 +34,7 @@ IND_COPY = {
         approach_h="Pure metal thread you can wash",
         approach=('Metal fiber can be spun and woven like a textile fiber. QL turns it into conductive yarn, signal thread '
                   'and heating fabrics that stay breathable and anti-static. QL yarn is widely used in electrically heated '
-                  'fabrics; heated garments made with it have been used at the Winter Olympics.'),
+                  'fabrics; our washable pure metal thread is supplied to heated-garment manufacturers, whose garments have been used at the Winter Olympics.'),
         benefits=['Soft and flexible — can be sewn, knitted and woven on standard equipment',
                   'Conductivity comes from the metal itself, so it survives washing',
                   'Stable resistance for low-voltage heating elements',
@@ -72,7 +72,7 @@ IND_COPY = {
         uses=['Porous media for gas burners', 'Sintered metal fiber bodies for surface combustion'],
         stats=[]),
     'a-hydrogen.html': dict(
-        tile='ind-h2-12', hero='img/ind-h2-12.webp',
+        tile='ind-h2-13', hero='img/ind-h2-13.webp',
         tag='Metal fiber current collectors for water electrolysis and flow batteries.',
         short='Nickel, titanium and copper sintered felt as porous, conductive layers.',
         challenge=('Electrolysers and flow batteries need a layer that is porous enough for gas and liquid to pass, '
@@ -102,7 +102,7 @@ IND_COPY = {
               'Communication cable shielding', 'Static discharge and equipment grounding'],
         stats=[('99%+', 'typical shielding'), ('2 μm', 'finest fiber'), ('316L', 'standard material')]),
     'a-other.html': dict(
-        tile='other-network', hero='img/e16-other.webp',
+        tile='other-network', hero='img/e17-other.webp',
         tag="Your industry isn't listed? It could be the next one.",
         short='Metal fiber is a platform material. Bring your conditions and we will develop the application with you.',
         challenge=('Metal fiber is both a metal and a fiber: it conducts, withstands heat and corrosion, can be made '

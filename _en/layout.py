@@ -10,7 +10,7 @@ from data import LINES, INDUSTRIES
 from spec import SPEC, SPEC_OV, ql_name
 
 SITE = 'https://qlfiber-en.netlify.app'
-CN_SITE = 'https://qianglun.netlify.app'
+CN_SITE = 'https://www.qlfiber.com'
 EMAIL = 'hcq@jl-jiber.com'
 TEL = '+86 153 5992 7344'
 TEL_RAW = '+8615359927344'
@@ -18,7 +18,7 @@ TEL2 = '+86 597 2799968'
 TEL2_RAW = '+865972799968'
 ADDR = 'No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China'
 CO = 'Fujian QL Metal Fiber Co., Ltd.'
-VER = '20261228a'
+VER = '20261229a'
 
 # English page -> Chinese counterpart (for the language switch and hreflang)
 CN_MAP = {'index.html': 'index.html', 'about.html': 'about.html', 'history.html': 'history.html',
@@ -165,6 +165,7 @@ def header(page):
 <header id="hdr"><div class="wrap hd">
   <a class="brand" href="index.html" aria-label="QL Metal Fiber home"><img class="lmr" src="img/logo-mark-r.png" alt="QL logo" width="46" height="46"><span><b>QL Metal Fiber</b><small>{CO}</small></span></a>
   <nav class="nav" aria-label="Main"><ul class="nv">
+    <li class="ni{' on' if sec == 'home' else ''}"><a class="nl" href="index.html">Home</a></li>
     {it('products', 'Products', 'products.html', nav_products(), True)}
     {it('applications', 'Applications', 'applications.html', nav_apps())}
     {it('caps', 'Capabilities', 'manufacturing.html', drop(CAPS))}
@@ -180,6 +181,7 @@ def header(page):
 </div></header>
 <div class="mnav" hidden><div class="mnav-in">
   <button class="ib mclose" aria-label="Close menu">{ico('close')}</button>
+  <a class="mtop" href="index.html">Home</a>
   <details open><summary>Products</summary><a href="products.html">All products</a>{''.join(f'<a href="{l["file"]}">{esc(l["name"])}</a>' for l in LINES)}</details>
   <details><summary>Applications</summary><a href="applications.html">All applications</a>{''.join(f'<a href="{i["file"]}">{esc(i["name"])}</a>' for i in INDUSTRIES)}</details>
   <details><summary>Capabilities</summary>{''.join(f'<a href="{u}">{t}</a>' for t, u in CAPS)}</details>
