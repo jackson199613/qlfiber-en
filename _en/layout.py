@@ -18,7 +18,7 @@ TEL2 = '+86 597 2799968'
 TEL2_RAW = '+865972799968'
 ADDR = 'No. 11 Huangbang Road, Economic and Technological Development Zone, Dongxiao Town, Longyan, Fujian, China'
 CO = 'Fujian QL Metal Fiber Co., Ltd.'
-VER = '20261229b'
+VER = '20261231a'
 
 # English page -> Chinese counterpart (for the language switch and hreflang)
 CN_MAP = {'index.html': 'index.html', 'about.html': 'about.html', 'history.html': 'history.html',
@@ -126,7 +126,7 @@ def drop(links):
 
 CAPS = [("Manufacturing", "manufacturing.html"), ("Quality &amp; Certifications", "quality.html"),
         ("R&amp;D Center", "rd.html"), ("Lab &amp; Testing", "lab.html"), ("Patents &amp; Standards", "patents.html")]
-COMPANY = [("About QL", "about.html"), ("History", "history.html"), ("News", "news.html")]
+COMPANY = [("About QL", "about.html"), ("History", "history.html"), ("Blog", "news.html"), ("Technical Innovation", "innovation.html")]
 RES = [("Technical Articles", "insights.html"), ("FAQ", "faq.html"), ("Glossary", "glossary.html"),
        ("Downloads", "downloads.html"), ("Request a Sample", "sample.html")]
 

@@ -34,7 +34,7 @@ SPEC = {
     ('Dimensional and geometric tolerances', 'Dimensional and geometric tolerances are controlled throughout machining.')],
  ('media', 'felt'): [
     ('Short fibers sintered into felt', 'A non-woven filter medium made by high-temperature sintering of randomly laid short metal fibers, which fuse together.'),
-    ('Uniform connected pores, good permeability', 'Made from ultra-fine metal fiber, it forms an interconnected, uniform pore structure with high porosity and good permeability.'),
+    ('Uniform connected pores, good permeability', 'Made from ultra-fine metal fiber, it forms an interconnected, uniform pore structure with high porosity and good permeability, and it can be made in very large sizes.'),
     ('For hot, viscous fluids', 'An ideal filter material for high-temperature, high-viscosity fluid filtration.')],
  ('media', 'composite'): [
     ('Fiber felt + wire mesh support layer', 'Metal fiber felt with a metal wire mesh support layer added as needed to increase structural strength.'),

@@ -104,12 +104,12 @@ def home():
   <div>
     <p class="eyebrow">QL Metal Fiber · Smart manufacturing for the future</p>
     <h1>Metal fiber that holds up where <mark>heat, corrosion</mark> and fine filtration meet</h1>
-    <p class="lead">From micron-scale stainless steel fiber to yarn, high-temperature textiles, sintered filter media, filter elements and filtration systems — made in our own plants in Longyan, China.</p>
+    <p class="lead">From micron-scale stainless steel fiber to yarn, high-temperature textiles, sintered filter media, filter elements and filtration systems — made in our own plants in Longyan, China. We have taken part in drafting several Chinese national and industry standards, and our products are sold worldwide.</p>
     <ul class="ticks"><li>{ico('check')}Five product lines, 20 products, one supplier</li><li>{ico('check')}Made to your drawing and operating conditions</li><li>{ico('check')}Samples and lab testing before you commit</li></ul>
     <div class="hero-act"><a class="btn btn-y" href="contact.html#rfq">Get a Quote{ARW}</a><a class="btn btn-o" href="products.html">Browse products</a></div>
   </div>
   <div class="hero-pic">
-    <div class="main"><img src="img/pc-yarn-thread-v14.webp" alt="QL metal fiber thread on cones" fetchpriority="high"></div>
+    <div class="main"><img src="img/hero-products-v1.webp" alt="QL product range: filtration systems, filter elements, sintered metal fiber felt, metal fiber thread, woven tape and high-temperature sleeving" fetchpriority="high"></div>
     <div class="float f1"><img src="img/pc-media-felt-v14.webp" alt=""><div><b>2 μm</b><span>finest fiber in volume production</span></div></div>
     <div class="float f2"><img src="img/pc-purify-trough.webp" alt=""><div><b>600 m³/h</b><span>oil recovery per system</span></div></div>
   </div>

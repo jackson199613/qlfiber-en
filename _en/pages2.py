@@ -272,12 +272,12 @@ def news_pages():
         html = head(f'{n["title"]} | QL Metal Fiber News', n['sum'], f'{n["slug"]}.html', og_img=n['img'],
                     schema=[crumbs_ld([('News', 'news.html'), (n['title'], None)]), ld]) + header(f'{n["slug"]}.html') + f'''
 <section class="phero"><div class="wrap ph-g"><div class="ph-t">
-<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i>/</i><a href="news.html">News</a><i>/</i><span aria-current="page">{n['cat']}</span></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><i>/</i><a href="news.html">Blog</a><i>/</i><span aria-current="page">{n['cat']}</span></nav>
 <p class="eyebrow">{n['cat']}</p><h1 style="font-size:clamp(28px,3.2vw,42px)">{esc(n['title'])}</h1><div class="art-meta"><time>{n['date']}</time><span>Fujian QL Metal Fiber Co., Ltd.</span></div></div></div></section>
 <section class="sec"><div class="wrap art">
   <article class="prose"><figure><img src="{n['img']}" alt="" ></figure><p class="lead" style="font-size:18px">{esc(n['sum'])}</p>{body}{f'<div class="gal g3" style="grid-template-columns:repeat(2,1fr);margin-top:26px">{gal}</div>' if gal else ''}{nav}</article>
   <aside class="art-side"><div class="box y"><h3>Talk to an engineer</h3><p>Questions about the products in this story?</p><p style="margin-top:14px"><a class="btn btn-y sm" href="contact.html#rfq">Get a Quote{ARW}</a></p></div>
-  <div class="box"><h3>More news</h3><ul class="ticks" style="margin-top:10px">{more}</ul></div></aside>
+  <div class="box"><h3>More posts</h3><ul class="ticks" style="margin-top:10px">{more}</ul></div></aside>
 </div></section>
 ''' + footer()
         put(f'{n["slug"]}.html', html)
@@ -504,3 +504,6 @@ def notfound():
         '404', "We couldn't find that page", 'The link may be out of date. One of these will probably help.', [('Page not found', None)],
         actions=[('Browse products', 'products.html', 'btn-y'), ('Applications', 'applications.html', 'btn-o'), ('Contact', 'contact.html', 'btn-o')]) + footer()
     put('404.html', html)
+
+# NOTE 2026-12-31: rd.html has a hand-added "Founder" section (id="founder", .fdr/.stdwall) before Partnerships. build.py does not generate it.
+# NOTE 2026-12-31: news.html / innovation.html are produced by _en/blog.py (blog layout), not by build.py.
